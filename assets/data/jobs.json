@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:24:52Z",
+  "updated": "2026-11-30T11:38:20Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -85,6 +85,17 @@
       }
     ],
     "business analyst": [
+      {
+        "title": "AI Business Analyst",
+        "company": "PensionDanmark",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1720485",
+        "posted": "2026-11-30",
+        "snippet": "Vil du omsætte forretningens behov til AI-løsninger, der skaber værdi og bliver brugt?Vi har allerede AI-løsninger i produktion og vil nu bringe teknologien ud i flere dele af PensionDanmark. Du følger initiativerne hele vejen, dr",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
       {
         "title": "IT Business Analyst – få systemer, data og forretning til at hænge sammen",
         "company": "Toyota Danmark A/S",
@@ -198,6 +209,28 @@
     ],
     "business intelligence": [
       {
+        "title": "Business Intelligence- og datakonsulent til Digitalisering & Data",
+        "company": "Nordværk I/S",
+        "location": "Aalborg",
+        "url": "https://www.jobindex.dk/vis-job/h1714988",
+        "posted": "2026-11-09",
+        "snippet": "Vil du være med til at udvikle Nordværks Business Intelligence-løsninger og skabe sammenhæng fra data til brugervenlige rapporter og dataindsigter.Vi søger en Business Intelligence- og datakonsulent, der kan arbejde bredt med BI o",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Studentermedhjælper til HR-data, Power BI og digitale løsninger",
+        "company": "Erhvervsakademi København",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1720382",
+        "posted": "2026-11-30",
+        "snippet": "Vil du bruge dine analytiske kompetencer på HR-data, rapportering og datavisualisering?Hos Erhvervsakademi København (EK) får du mulighed for at arbejde med Power BI, Excel og HR-systemer i en stor uddannelsesorganisation, hvor so",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
+      },
+      {
         "title": "Junior Business Partner (Studentermedhjælper) til AI, data og digital forretningsudvikling",
         "company": "Aon Denmark A/S",
         "location": "Copenhagen",
@@ -244,6 +277,17 @@
         "job_type": "full-time"
       },
       {
+        "title": "Studentermedhjælper til HR-data, Power BI og digitale løsninger",
+        "company": "Erhvervsakademi København",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1720382",
+        "posted": "2026-11-30",
+        "snippet": "Vil du bruge dine analytiske kompetencer på HR-data, rapportering og datavisualisering?Hos Erhvervsakademi København (EK) får du mulighed for at arbejde med Power BI, Excel og HR-systemer i en stor uddannelsesorganisation, hvor so",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
+      },
+      {
         "title": "Studentermedhjælper til Bird & Birds Corporate M&A-team",
         "company": "Bird & Bird Advokatpartnerselskab",
         "location": "Copenhagen",
@@ -264,6 +308,17 @@
         "posted": "2026-11-27",
         "snippet": "Today, more than 6 million store replenishment decisions are made daily in BESTSELLER. We're developing a new approach to replenishment, combining probabilistic demand forecasting with an economic decision engine to optimise daily",
         "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Seniorkonsulent og data scientist med flair for datamodeller, økonomi og forretningsforståelse",
+        "company": "Dansk Erhverv",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1719080",
+        "posted": "2026-11-24",
+        "snippet": "Dansk Erhverv søger en seniorkonsulent med stærke kompetencer inden for datamodellering og analyse, solid erfaring med Power BI og lyst til at bruge AI til at udvikle analyser og arbejdsprocesser.Du motiveres af at omsætte data ti",
+        "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
       },
