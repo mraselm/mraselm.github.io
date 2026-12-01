@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:38:20Z",
+  "updated": "2026-12-01T02:08:58Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -71,17 +71,6 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
-      },
-      {
-        "title": "Systemansvarlig dataanalytiker søges til Finansrådgiverne i Brøndby (lige ved Glostrup st.)",
-        "company": "Æ Byró",
-        "location": "Brøndby",
-        "url": "https://www.jobindex.dk/vis-job/r14113842",
-        "posted": "2026-11-20",
-        "snippet": "Finansrådgiverne samler kundehåndtering, rådgivning og dataanalyse på en ny Microsoft-platform.",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
       }
     ],
     "business analyst": [
@@ -130,12 +119,12 @@
         "job_type": "full-time"
       },
       {
-        "title": "Business Analyst",
-        "company": "AL Sydbank",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1713770",
-        "posted": "2026-11-05",
-        "snippet": "Vil du udfordres fagligt og arbejde tæt sammen med nogle af branchens dygtige specialister?Bliv Business Analyst i Reporting & Tax – og sæt dit aftryk på vigtige områder/processer i en afdeling med stærkt sammenhold og et højt fag",
+        "title": "Business Analyst/Sagsbehandler til Studie- og udviklingssektionen",
+        "company": "Forsvaret",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14128266",
+        "posted": "2026-11-30",
+        "snippet": "Vil du arbejde med datadrevne analyser og forligsudvikling inden for nogle af Forsvarets mest aktuelle og strategisk vigtige områder?",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
@@ -191,6 +180,17 @@
         "url": "https://www.jobindex.dk/vis-job/h1715764",
         "posted": "2026-11-11",
         "snippet": "Vil du være med til at skabe en moderne og fremtidssikret it-understøttelse til treasury-området?Vi søger en forretningsorienteret profil med relevant erfaring inden for forretningsanalyse. Du motiveres af et bredt samarbejde på t",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Datadreven forretningsanalytiker med fokus på driftsudvikling",
+        "company": "Familieretshuset",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14127674",
+        "posted": "2026-11-30",
+        "snippet": "Har du det bedst, når data bliver til bedre beslutninger og smartere drift?",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
@@ -406,17 +406,6 @@
         "url": "https://www.jobindex.dk/vis-job/h1718437",
         "posted": "2026-11-20",
         "snippet": "Vil du bygge AI-løsninger, der kommer videre end prototypen og gør en forskel i hverdagen?Du bliver en del af vores nye afdeling Servicetransformation og teamet Intelligent Serviceudvikling. Her får du mulighed for at arbejde med",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "AI Engineer til Forsvarets AI Center",
-        "company": "Forsvaret",
-        "location": "Lyngby",
-        "url": "https://www.jobindex.dk/vis-job/h1708229",
-        "posted": "2026-11-12",
-        "snippet": "Kan du forklare attention på en serviet, træne en transformer fra bunden, og bygge de evals, der afslører, om den faktisk virker? Og vil du bruge dine evner på noget, der virkelig betyder noget?Så har vi en mission, adgang til Dan",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
