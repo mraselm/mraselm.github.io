@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:08:06Z",
+  "updated": "2026-12-03T18:11:23Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -86,23 +86,23 @@
     ],
     "business analyst": [
       {
+        "title": "Digital Business Analyst - Mæglerportalen (B2B), Commercial Lines DK",
+        "company": "Tryg Forsikring A/S",
+        "location": "Ballerup",
+        "url": "https://www.jobindex.dk/vis-job/h1721819",
+        "posted": "2026-12-03",
+        "snippet": "Vil du være med til at digitalisere fremtidens løsninger til forsikringsmæglere?Din vigtigste opgave bliver at sikre, at idéer og forretningsbehov omsættes til gennemarbejdede features, user stories og acceptkriterier med høj kval",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "AI Business Analyst",
         "company": "PensionDanmark",
         "location": "Copenhagen",
         "url": "https://www.jobindex.dk/vis-job/h1720485",
         "posted": "2026-11-30",
         "snippet": "Vil du omsætte forretningens behov til AI-løsninger, der skaber værdi og bliver brugt?Vi har allerede AI-løsninger i produktion og vil nu bringe teknologien ud i flere dele af PensionDanmark. Du følger initiativerne hele vejen, dr",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "IT Business Analyst – få systemer, data og forretning til at hænge sammen",
-        "company": "Toyota Danmark A/S",
-        "location": "Søborg",
-        "url": "https://www.jobindex.dk/vis-job/h1718734",
-        "posted": "2026-11-23",
-        "snippet": "En integration skal fungere. Data skal lande det rigtige sted. Og fælles IT-løsninger skal fungere i praksis – også når danske krav og arbejdsgange skal tænkes ind.Du får en bred teknisk rolle, hvor du følger opgaver fra analyse o",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
@@ -209,17 +209,6 @@
     ],
     "business intelligence": [
       {
-        "title": "Business Intelligence- og datakonsulent til Digitalisering & Data",
-        "company": "Nordværk I/S",
-        "location": "Aalborg",
-        "url": "https://www.jobindex.dk/vis-job/h1714988",
-        "posted": "2026-11-09",
-        "snippet": "Vil du være med til at udvikle Nordværks Business Intelligence-løsninger og skabe sammenhæng fra data til brugervenlige rapporter og dataindsigter.Vi søger en Business Intelligence- og datakonsulent, der kan arbejde bredt med BI o",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
         "title": "Sr. BI Analyst (Data Engineering)",
         "company": "LEGO System A/S",
         "location": "Billund",
@@ -237,17 +226,6 @@
         "url": "https://www.jobindex.dk/vis-job/h1721138",
         "posted": "2026-12-01",
         "snippet": "Vi søger en serviceminded studentermedhjælper til vores biblioteksafdeling på uddannelsesområdet Byggeri og Energi. Vi tilbyder et studiejob med selvstændige og overskuelige arbejdsopgaver i et uformelt studiemiljø.Dine arbejdsopg",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "student"
-      },
-      {
-        "title": "Studentermedhjælper til HR-data, Power BI og digitale løsninger",
-        "company": "Erhvervsakademi København",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1720382",
-        "posted": "2026-11-30",
-        "snippet": "Vil du bruge dine analytiske kompetencer på HR-data, rapportering og datavisualisering?Hos Erhvervsakademi København (EK) får du mulighed for at arbejde med Power BI, Excel og HR-systemer i en stor uddannelsesorganisation, hvor so",
         "lang": "da",
         "source": "jobindex",
         "job_type": "student"
@@ -283,17 +261,6 @@
         "url": "https://www.jobindex.dk/vis-job/h1721138",
         "posted": "2026-12-01",
         "snippet": "Vi søger en serviceminded studentermedhjælper til vores biblioteksafdeling på uddannelsesområdet Byggeri og Energi. Vi tilbyder et studiejob med selvstændige og overskuelige arbejdsopgaver i et uformelt studiemiljø.Dine arbejdsopg",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "student"
-      },
-      {
-        "title": "Studentermedhjælper til HR-data, Power BI og digitale løsninger",
-        "company": "Erhvervsakademi København",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1720382",
-        "posted": "2026-11-30",
-        "snippet": "Vil du bruge dine analytiske kompetencer på HR-data, rapportering og datavisualisering?Hos Erhvervsakademi København (EK) får du mulighed for at arbejde med Power BI, Excel og HR-systemer i en stor uddannelsesorganisation, hvor so",
         "lang": "da",
         "source": "jobindex",
         "job_type": "student"
@@ -445,17 +412,6 @@
       },
       {
         "title": "Senior AI Engineer",
-        "company": "Novo",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14119606",
-        "posted": "2026-11-24",
-        "snippet": "As a Senior AI Engineer in AI & Workforce Transformation, you will design, build and run AI agent workflows that improve how POCA delivers its services.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Senior AI Engineer",
         "company": "",
         "location": "Copenhagen",
         "url": "https://www.jobindex.dk/vis-job/r14114375",
@@ -475,6 +431,17 @@
         "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
+      },
+      {
+        "title": "Data Scientist (Internship)",
+        "company": "",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14135314",
+        "posted": "2026-12-03",
+        "snippet": "Hoopoz is an agentic AI lab working on online compliance and market intelligence.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "part-time"
       }
     ],
     "graduate program": []
