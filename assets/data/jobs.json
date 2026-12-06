@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T08:53:14Z",
+  "updated": "2026-12-06T17:54:01Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -8,42 +8,96 @@
     "data analyst": [],
     "business analyst": [],
     "business intelligence": [],
-    "bi specialist": [
-      {
-        "title": "Data & BI Specialist - Business Finance",
-        "company": "NDI Group A/S",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/h1721405",
-        "posted": "2026-12-02",
-        "snippet": "Vil du være med til at bygge det datafundament, som NDI's systemer og beslutninger hviler på? Vi søger en Data & BI Specialist til vores BI-Team, der som en del af vores Business Finance afdeling skal udvikle og drive datalagene i",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "part-time"
-      },
-      {
-        "title": "Senior BI Specialist med stærk forretningsforståelse til Energi Fyn",
-        "company": "Energi Fyn",
-        "location": "Odense",
-        "url": "https://www.jobindex.dk/vis-job/h1717299",
-        "posted": "2026-11-17",
-        "snippet": "Vil du udvikle beslutningsorienteret rapportering og samtidig være med til at sætte retningen for, hvordan BI anvendes på tværs af Energi Fyn?Som Senior BI Specialist får du en central rolle i at forme retningen for BI på tværs af",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "part-time"
-      },
-      {
-        "title": "Senior BI Specialist med stærk forretningsforståelse til Energi Fyn",
-        "company": "Energi Fyn",
-        "location": "Odense",
-        "url": "https://www.jobindex.dk/vis-job/r14107082",
-        "posted": "2026-11-17",
-        "snippet": "Vil du udvikle beslutningsorienteret rapportering og samtidig være med til at sætte retningen for, hvordan BI anvendes på tværs af Energi Fyn?",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "part-time"
-      }
-    ],
+    "bi specialist": [],
     "data scientist": [
+      {
+        "title": "Data Scientist, Optimisation & Operations Research",
+        "company": "BESTSELLER",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/h1720067",
+        "posted": "2026-11-27",
+        "snippet": "Today, more than 6 million store replenishment decisions are made daily in BESTSELLER. We're developing a new approach to replenishment, combining probabilistic demand forecasting with an economic decision engine to optimise daily",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Seniorkonsulent og data scientist med flair for datamodeller, økonomi og forretningsforståelse",
+        "company": "Dansk Erhverv",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1719080",
+        "posted": "2026-11-24",
+        "snippet": "Dansk Erhverv søger en seniorkonsulent med stærke kompetencer inden for datamodellering og analyse, solid erfaring med Power BI og lyst til at bruge AI til at udvikle analyser og arbejdsprocesser.Du motiveres af at omsætte data ti",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Scientist til Team Data og Analyse",
+        "company": "Finansforbundet",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1718920",
+        "posted": "2026-11-24",
+        "snippet": "Vi søger en kollega, der vil tale med kollegerne for at forstå deres ønsker, hjælpe med at stille de rigtige spørgsmål og omsætte svarene til konkrete løsninger blandt andet i Power BI, Microsoft Fabric, SQL eller Python. Vi tilby",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "FE søger DevOps- & Data Science-profiler",
+        "company": "Forsvarets Efterretningstjeneste",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1717823",
+        "posted": "2026-11-19",
+        "snippet": "FE’s afdeling for data og platforme er bl.a. ansvarlig for FE’s centrale data science enhed, og vi søger en ny kollega som kan arbejde i spændet mellem DevOps og data science. Det inkluderer en bred vifte af opgaver, både inden fo",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Senior AI Engineer - Kolding",
+        "company": "GLS Denmark A/S",
+        "location": "Kolding",
+        "url": "https://www.jobindex.dk/vis-job/h1716686",
+        "posted": "2026-11-16",
+        "snippet": "Vil du bygge AI-løsninger, der skaber målbare resultater i praksis? Og hvad nu, hvis den bedste løsning er den, ingen har bedt om endnu?Som Senior AI Engineer får du en central rolle i at designe, udvikle og idriftsætte GenAI- og",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Scientist til Analytics i TV 2",
+        "company": "TV 2 Danmark A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14137419",
+        "posted": "2026-12-04",
+        "snippet": "Vil du bruge Data Science, Machine Learning og AI til at styrke relationen mellem TV 2 og vores kunder?I TV 2 søger vi en Data Scientist til Analytics i Produkt.",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Scientist (Internship)",
+        "company": "",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14135314",
+        "posted": "2026-12-03",
+        "snippet": "Hoopoz is an agentic AI lab working on online compliance and market intelligence.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Science Manager Specialist",
+        "company": "LEGO System A/S",
+        "location": "Billund",
+        "url": "https://www.jobindex.dk/vis-job/r14135983",
+        "posted": "2026-12-03",
+        "snippet": "Just imagine turning manufacturing data into smarter decisions that improve how our production machinery performs.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
       {
         "title": "Senior AI engineer, Permanent contract",
         "company": "Devoteam A/S",
@@ -51,6 +105,94 @@
         "url": "https://www.jobindex.dk/vis-job/r14108556",
         "posted": "2026-11-17",
         "snippet": "Join our multidisciplinary team of Data specialists, Product Designers, Business consultants, Security experts, Cloud Engineers, Developers...",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Scientists (AI) til Forsvarets nye IT-platform",
+        "company": "Forsvaret",
+        "location": "Ballerup",
+        "url": "https://www.jobindex.dk/vis-job/r14116302",
+        "posted": "2026-11-23",
+        "snippet": "Motiveres du af teamwork og opbygning og udvikling af AI i krydsfeltet mellem forretning, data og teknologi?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Robotics Vision & AI Engineer",
+        "company": "BEUMER Group A/S",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/h1722103",
+        "posted": "2026-12-04",
+        "snippet": "Do you want to turn advanced computer vision and AI into reliable, scalable airport automation products?You will collaborate with colleagues across software, robotics, controls, mechanical and electrical engineering to transform p",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Forward Deployed AI Engineer til Semler IT",
+        "company": "Semler Gruppen",
+        "location": "Brøndby",
+        "url": "https://www.jobindex.dk/vis-job/h1722318",
+        "posted": "2026-12-04",
+        "snippet": "Du vil arbejde med konkrete muligheder på tværs af Semler Gruppen, herunder automatisering af processer, bedre beslutningsstøtte og nye kunde- og medarbejderoplevelser. Vi søger én, der drives af at levere forretningsværdi og -løs",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "AI Engineer",
+        "company": "SVITZER",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1718604",
+        "posted": "2026-11-23",
+        "snippet": "You will combine hands-on engineering with technical ownership and direct exposure to operational and commercial challenges.Working alongside an AI platform engineer and an AI developer, you will have the autonomy to drive selecte",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "AI-udvikler / AI Engineer",
+        "company": "Krifa",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/h1718437",
+        "posted": "2026-11-20",
+        "snippet": "Vil du bygge AI-løsninger, der kommer videre end prototypen og gør en forskel i hverdagen?Du bliver en del af vores nye afdeling Servicetransformation og teamet Intelligent Serviceudvikling. Her får du mulighed for at arbejde med",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "AI Engineer",
+        "company": "",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14123651",
+        "posted": "2026-11-26",
+        "snippet": "Traditional property management is still shaped by fragmented workflows, where tracking rent payments, contractor invoices, e-Boks, and...",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Senior AI Engineer",
+        "company": "",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14114375",
+        "posted": "2026-11-20",
+        "snippet": "The AI CFO is the heart of Sumary.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Forward Deployed AI Engineer",
+        "company": "Capgemini Danmark A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14108043",
+        "posted": "2026-11-17",
+        "snippet": "You will work at the intersection of AI technology, software engineering, and business transformation.",
         "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
