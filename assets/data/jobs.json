@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T01:00:33Z",
+  "updated": "2026-12-06T08:53:14Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -7,21 +7,55 @@
   "categories": {
     "data analyst": [],
     "business analyst": [],
-    "business intelligence": [
+    "business intelligence": [],
+    "bi specialist": [
       {
-        "title": "Business Intelligence analytiker – med flair for håndtering af data, analyser og BI-rapportering",
-        "company": "Administrations- og Servicestyrelsen",
-        "location": "Herning",
-        "url": "https://www.jobindex.dk/vis-job/h1722131",
-        "posted": "2026-12-04",
-        "snippet": "Kunne du tænke dig en hverdag, hvor du er i tæt kontakt med styrelserne og leverer indsigt til hele Skatte- og Vækstministeriets koncern via forskellige typer af data?Opgaverne spænder bredt fra udarbejdelsen af faste årshjulsleve",
+        "title": "Data & BI Specialist - Business Finance",
+        "company": "NDI Group A/S",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/h1721405",
+        "posted": "2026-12-02",
+        "snippet": "Vil du være med til at bygge det datafundament, som NDI's systemer og beslutninger hviler på? Vi søger en Data & BI Specialist til vores BI-Team, der som en del af vores Business Finance afdeling skal udvikle og drive datalagene i",
         "lang": "da",
+        "source": "jobindex",
+        "job_type": "part-time"
+      },
+      {
+        "title": "Senior BI Specialist med stærk forretningsforståelse til Energi Fyn",
+        "company": "Energi Fyn",
+        "location": "Odense",
+        "url": "https://www.jobindex.dk/vis-job/h1717299",
+        "posted": "2026-11-17",
+        "snippet": "Vil du udvikle beslutningsorienteret rapportering og samtidig være med til at sætte retningen for, hvordan BI anvendes på tværs af Energi Fyn?Som Senior BI Specialist får du en central rolle i at forme retningen for BI på tværs af",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "part-time"
+      },
+      {
+        "title": "Senior BI Specialist med stærk forretningsforståelse til Energi Fyn",
+        "company": "Energi Fyn",
+        "location": "Odense",
+        "url": "https://www.jobindex.dk/vis-job/r14107082",
+        "posted": "2026-11-17",
+        "snippet": "Vil du udvikle beslutningsorienteret rapportering og samtidig være med til at sætte retningen for, hvordan BI anvendes på tværs af Energi Fyn?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "part-time"
+      }
+    ],
+    "data scientist": [
+      {
+        "title": "Senior AI engineer, Permanent contract",
+        "company": "Devoteam A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14108556",
+        "posted": "2026-11-17",
+        "snippet": "Join our multidisciplinary team of Data specialists, Product Designers, Business consultants, Security experts, Cloud Engineers, Developers...",
+        "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
       }
     ],
-    "bi specialist": [],
-    "data scientist": [],
     "graduate program": []
   }
 }
