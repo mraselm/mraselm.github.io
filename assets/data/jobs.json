@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:30:43Z",
+  "updated": "2026-12-07T22:54:13Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -16,6 +16,61 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
+      },
+      {
+        "title": "BI-/dataanalytikere til at omsætte data til handlingsorienteret indsigt",
+        "company": "Forsvarets Efterretningstjeneste",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1722566",
+        "posted": "2026-12-07",
+        "snippet": "Vil du være med til at omsætte rå forretningsdata til handlingsorienteret indsigt, der understøtter FE's operative ledelse og styrker beslutningsgrundlaget for beslutninger, der kan være afgørende for Danmarks sikkerhed?Dine opgav",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Dataanalytiker - skab indsigt i passagerdata og indtægter i DSB",
+        "company": "DSB",
+        "location": "Taastrup",
+        "url": "https://www.jobindex.dk/vis-job/h1720937",
+        "posted": "2026-12-01",
+        "snippet": "Gør komplekse passagerdata til forståelige indsigter, der dokumenterer DSB’s rejsetal og indtægter.Det bedste ved jobbet er, at der er mange spændende dataopgaver og muligheder for at benytte forskellige metoder og løsninger. Vi h",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Systemansvarlig dataanalytiker søges til Finansrådgiverne i Brøndby (lige ved Glostrup st.)",
+        "company": "Æ Byró",
+        "location": "Brøndby",
+        "url": "https://www.jobindex.dk/vis-job/r14113842",
+        "posted": "2026-11-20",
+        "snippet": "Finansrådgiverne samler kundehåndtering, rådgivning og dataanalyse på en ny Microsoft-platform.",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "BI & Data Analyst (Microsoft Fabric)",
+        "company": "PHM Danmark ApS",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1718300",
+        "posted": "2026-11-20",
+        "snippet": "Vil du være med til at udvikle det datagrundlag, der driver finansiel rapportering, BI og beslutningsstøtte for nogle af Danmarks største ejendomsinvestorer?Rollen er til dig, der trives i krydsfeltet mellem data, teknologi og for",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "part-time"
+      },
+      {
+        "title": "Student Data Analyst for Sales & Promotion",
+        "company": "Everllence",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1717282",
+        "posted": "2026-11-17",
+        "snippet": "Everllence in Copenhagen is looking for a motivated Student Data Analyst to join our Sales & Promotion team for two-stroke engines in the marine industry.We are looking for a curious and structured student who enjoys working with",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "part-time"
       }
     ],
     "business analyst": [],
@@ -23,15 +78,92 @@
     "bi specialist": [],
     "data scientist": [
       {
-        "title": "Data Scientists (AI) til Forsvarets nye IT-platform",
-        "company": "Forsvaret",
-        "location": "Ballerup",
-        "url": "https://www.jobindex.dk/vis-job/r14116302",
-        "posted": "2026-11-23",
-        "snippet": "Motiveres du af teamwork og opbygning og udvikling af AI i krydsfeltet mellem forretning, data og teknologi?",
+        "title": "Data Scientist, Optimisation & Operations Research",
+        "company": "BESTSELLER",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/h1720067",
+        "posted": "2026-11-27",
+        "snippet": "Today, more than 6 million store replenishment decisions are made daily in BESTSELLER. We're developing a new approach to replenishment, combining probabilistic demand forecasting with an economic decision engine to optimise daily",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Seniorkonsulent og data scientist med flair for datamodeller, økonomi og forretningsforståelse",
+        "company": "Dansk Erhverv",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1719080",
+        "posted": "2026-11-24",
+        "snippet": "Dansk Erhverv søger en seniorkonsulent med stærke kompetencer inden for datamodellering og analyse, solid erfaring med Power BI og lyst til at bruge AI til at udvikle analyser og arbejdsprocesser.Du motiveres af at omsætte data ti",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Scientist til Team Data og Analyse",
+        "company": "Finansforbundet",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1718920",
+        "posted": "2026-11-24",
+        "snippet": "Vi søger en kollega, der vil tale med kollegerne for at forstå deres ønsker, hjælpe med at stille de rigtige spørgsmål og omsætte svarene til konkrete løsninger blandt andet i Power BI, Microsoft Fabric, SQL eller Python. Vi tilby",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "FE søger DevOps- & Data Science-profiler",
+        "company": "Forsvarets Efterretningstjeneste",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1717823",
+        "posted": "2026-11-19",
+        "snippet": "FE’s afdeling for data og platforme er bl.a. ansvarlig for FE’s centrale data science enhed, og vi søger en ny kollega som kan arbejde i spændet mellem DevOps og data science. Det inkluderer en bred vifte af opgaver, både inden fo",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Senior AI Engineer - Kolding",
+        "company": "GLS Denmark A/S",
+        "location": "Kolding",
+        "url": "https://www.jobindex.dk/vis-job/h1716686",
+        "posted": "2026-11-16",
+        "snippet": "Vil du bygge AI-løsninger, der skaber målbare resultater i praksis? Og hvad nu, hvis den bedste løsning er den, ingen har bedt om endnu?Som Senior AI Engineer får du en central rolle i at designe, udvikle og idriftsætte GenAI- og",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Scientist (Internship)",
+        "company": "",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14135314",
+        "posted": "2026-12-03",
+        "snippet": "Hoopoz is an agentic AI lab working on online compliance and market intelligence.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Science Manager Specialist",
+        "company": "LEGO System A/S",
+        "location": "Billund",
+        "url": "https://www.jobindex.dk/vis-job/r14135983",
+        "posted": "2026-12-03",
+        "snippet": "Just imagine turning manufacturing data into smarter decisions that improve how our production machinery performs.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Senior AI engineer, Permanent contract",
+        "company": "Devoteam A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14108556",
+        "posted": "2026-11-17",
+        "snippet": "Join our multidisciplinary team of Data specialists, Product Designers, Business consultants, Security experts, Cloud Engineers, Developers...",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
       }
     ],
     "graduate program": []
