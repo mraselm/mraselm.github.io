@@ -1,15 +1,39 @@
 {
-  "updated": "2026-12-07T00:15:33Z",
+  "updated": "2026-12-07T08:30:43Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
   ],
   "categories": {
-    "data analyst": [],
+    "data analyst": [
+      {
+        "title": "Advanced Data Analyst til Analytics i TV 2",
+        "company": "TV 2 Danmark A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14137420",
+        "posted": "2026-12-04",
+        "snippet": "Advanced Data Analyst til Analytics i TV 2 Er du også vild med data?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      }
+    ],
     "business analyst": [],
     "business intelligence": [],
     "bi specialist": [],
-    "data scientist": [],
+    "data scientist": [
+      {
+        "title": "Data Scientists (AI) til Forsvarets nye IT-platform",
+        "company": "Forsvaret",
+        "location": "Ballerup",
+        "url": "https://www.jobindex.dk/vis-job/r14116302",
+        "posted": "2026-11-23",
+        "snippet": "Motiveres du af teamwork og opbygning og udvikling af AI i krydsfeltet mellem forretning, data og teknologi?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "part-time"
+      }
+    ],
     "graduate program": []
   }
 }
