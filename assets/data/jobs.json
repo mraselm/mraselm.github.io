@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:13:18Z",
+  "updated": "2026-12-08T20:29:46Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -7,34 +7,12 @@
   "categories": {
     "data analyst": [
       {
-        "title": "BI-/dataanalytikere til at omsætte data til handlingsorienteret indsigt",
-        "company": "Forsvarets Efterretningstjeneste",
+        "title": "Advanced Data Analyst til Analytics i TV 2",
+        "company": "TV 2 Danmark A/S",
         "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1722566",
-        "posted": "2026-12-07",
-        "snippet": "Vil du være med til at omsætte rå forretningsdata til handlingsorienteret indsigt, der understøtter FE's operative ledelse og styrker beslutningsgrundlaget for beslutninger, der kan være afgørende for Danmarks sikkerhed?Dine opgav",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "part-time"
-      },
-      {
-        "title": "Dataanalytiker - skab indsigt i passagerdata og indtægter i DSB",
-        "company": "DSB",
-        "location": "Taastrup",
-        "url": "https://www.jobindex.dk/vis-job/h1720937",
-        "posted": "2026-12-01",
-        "snippet": "Gør komplekse passagerdata til forståelige indsigter, der dokumenterer DSB’s rejsetal og indtægter.Det bedste ved jobbet er, at der er mange spændende dataopgaver og muligheder for at benytte forskellige metoder og løsninger. Vi h",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "part-time"
-      },
-      {
-        "title": "Systemansvarlig dataanalytiker søges til Finansrådgiverne i Brøndby (lige ved Glostrup st.)",
-        "company": "Æ Byró",
-        "location": "Brøndby",
-        "url": "https://www.jobindex.dk/vis-job/r14113842",
-        "posted": "2026-11-20",
-        "snippet": "Finansrådgiverne samler kundehåndtering, rådgivning og dataanalyse på en ny Microsoft-platform.",
+        "url": "https://www.jobindex.dk/vis-job/r14137420",
+        "posted": "2026-12-04",
+        "snippet": "Advanced Data Analyst til Analytics i TV 2 Er du også vild med data?",
         "lang": "da",
         "source": "jobindex",
         "job_type": "part-time"
@@ -42,12 +20,100 @@
     ],
     "business analyst": [
       {
+        "title": "Business Analyst til FinOps-teamet i Cloud Platforms and FinOps",
+        "company": "Energinet",
+        "location": "Fredericia",
+        "url": "https://www.jobindex.dk/vis-job/h1722256",
+        "posted": "2026-12-04",
+        "snippet": "Som Business Analyst i Energinets FinOps-team i Cloud Platforms and FinOps arbejder du tæt på både data, økonomi og udvikling, og du følger analyser fra behov til handling.Du bliver teamets anden Business Analyst i Fredericia og o",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Digital Business Analyst - Mæglerportalen (B2B), Commercial Lines DK",
+        "company": "Tryg Forsikring A/S",
+        "location": "Ballerup",
+        "url": "https://www.jobindex.dk/vis-job/h1721819",
+        "posted": "2026-12-03",
+        "snippet": "Vil du være med til at digitalisere fremtidens løsninger til forsikringsmæglere?Din vigtigste opgave bliver at sikre, at idéer og forretningsbehov omsættes til gennemarbejdede features, user stories og acceptkriterier med høj kval",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "AI Business Analyst",
+        "company": "PensionDanmark",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1720485",
+        "posted": "2026-11-30",
+        "snippet": "Vil du omsætte forretningens behov til AI-løsninger, der skaber værdi og bliver brugt?Vi har allerede AI-løsninger i produktion og vil nu bringe teknologien ud i flere dele af PensionDanmark. Du følger initiativerne hele vejen, dr",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Business Analyst med stærk AI-profil til 12-måneders barselsvikariat",
+        "company": "Dansk Retursystem A/S",
+        "location": "Taastrup",
+        "url": "https://www.jobindex.dk/vis-job/h1717135",
+        "posted": "2026-11-17",
+        "snippet": "Vil du omsætte AI og data til indsigt og løsninger, der gør en reel forskel for forretningen? Og har du samtidig erfaring med at bruge AI til at skabe smartere analyser, effektivisere arbejdsgange og gøre data mere tilgængeligt i",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Senior Business Analyst - AI solutions (FinCrime prevention)",
+        "company": "Danske Bank",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14143336",
+        "posted": "2026-12-08",
+        "snippet": "Are you curious about how AI can solve real business problems, and skilled at turning complex needs into clear, workable solutions?",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Global BMS01 Business Analyst",
+        "company": "Novo",
+        "location": "Taastrup",
+        "url": "https://www.jobindex.dk/vis-job/r14141149",
+        "posted": "2026-12-07",
+        "snippet": "In this role, you will be the link between our manufacturing sites and the IT product team behind the Building Management Solution, the...",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "Senior Business Analyst / Projektleder til AI & Data Innovation i Danica",
         "company": "Danske Bank",
         "location": "Denmark",
         "url": "https://www.jobindex.dk/vis-job/r14136255",
         "posted": "2026-12-04",
         "snippet": "Vil du være med til at omsætte AI og data til løsninger, der gør en reel forskel for kunder, medarbejdere og forretningen i Danica?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Chapter Lead for Business Analyst in Archive",
+        "company": "Danske Bank",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/r14135578",
+        "posted": "2026-12-03",
+        "snippet": "You will join a cross-functional area spanning 11 teams and core domains including Fees, Interest, Tax Reporting, and Customer Communication.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Business Analyst/Sagsbehandler til Studie- og udviklingssektionen",
+        "company": "Forsvaret",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14128266",
+        "posted": "2026-11-30",
+        "snippet": "Vil du arbejde med datadrevne analyser og forligsudvikling inden for nogle af Forsvarets mest aktuelle og strategisk vigtige områder?",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
