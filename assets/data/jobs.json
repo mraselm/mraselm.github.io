@@ -1,11 +1,44 @@
 {
-  "updated": "2026-12-08T20:29:46Z",
+  "updated": "2026-12-09T05:48:25Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
   ],
   "categories": {
     "data analyst": [
+      {
+        "title": "BI-/dataanalytikere til at omsætte data til handlingsorienteret indsigt",
+        "company": "Forsvarets Efterretningstjeneste",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1722566",
+        "posted": "2026-12-07",
+        "snippet": "Vil du være med til at omsætte rå forretningsdata til handlingsorienteret indsigt, der understøtter FE's operative ledelse og styrker beslutningsgrundlaget for beslutninger, der kan være afgørende for Danmarks sikkerhed?Dine opgav",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Dataanalytiker - skab indsigt i passagerdata og indtægter i DSB",
+        "company": "DSB",
+        "location": "Taastrup",
+        "url": "https://www.jobindex.dk/vis-job/h1720937",
+        "posted": "2026-12-01",
+        "snippet": "Gør komplekse passagerdata til forståelige indsigter, der dokumenterer DSB’s rejsetal og indtægter.Det bedste ved jobbet er, at der er mange spændende dataopgaver og muligheder for at benytte forskellige metoder og løsninger. Vi h",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Systemansvarlig dataanalytiker søges til Finansrådgiverne i Brøndby (lige ved Glostrup st.)",
+        "company": "Æ Byró",
+        "location": "Brøndby",
+        "url": "https://www.jobindex.dk/vis-job/r14113842",
+        "posted": "2026-11-20",
+        "snippet": "Finansrådgiverne samler kundehåndtering, rådgivning og dataanalyse på en ny Microsoft-platform.",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
       {
         "title": "Advanced Data Analyst til Analytics i TV 2",
         "company": "TV 2 Danmark A/S",
@@ -19,17 +52,6 @@
       }
     ],
     "business analyst": [
-      {
-        "title": "Business Analyst til FinOps-teamet i Cloud Platforms and FinOps",
-        "company": "Energinet",
-        "location": "Fredericia",
-        "url": "https://www.jobindex.dk/vis-job/h1722256",
-        "posted": "2026-12-04",
-        "snippet": "Som Business Analyst i Energinets FinOps-team i Cloud Platforms and FinOps arbejder du tæt på både data, økonomi og udvikling, og du følger analyser fra behov til handling.Du bliver teamets anden Business Analyst i Fredericia og o",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
       {
         "title": "Digital Business Analyst - Mæglerportalen (B2B), Commercial Lines DK",
         "company": "Tryg Forsikring A/S",
@@ -128,11 +150,90 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
+      },
+      {
+        "title": "Forretningsanalytiker Lead til HOFOR",
+        "company": "HOFOR",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1721243",
+        "posted": "2026-12-02",
+        "snippet": "Vil du være med til at udvikle Danmarks største multiforsyningsvirksomhed gennem dybdegående økonomiske analyser, omsætte disse til klare beslutningsgrundlag og udvikle effektive processer og redskaber?Din kerneopgave bliver at væ",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Forretningsanalytikere til udvikling af processer og samarbejde i politiets it-organisation",
+        "company": "Politi",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1718048",
+        "posted": "2026-11-19",
+        "snippet": "Vi er ved at etablere en ny sektion, der skal styrke samarbejdet mellem politikredsene og Koncern IT. Vores opgave er at skabe en mere enkel og sammenhængende vej fra politiets behov for it til prioritering, planlægning og konkret",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Datadreven forretningsanalytiker med fokus på driftsudvikling",
+        "company": "Familieretshuset",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14127674",
+        "posted": "2026-11-30",
+        "snippet": "Har du det bedst, når data bliver til bedre beslutninger og smartere drift?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
       }
     ],
     "business intelligence": [],
-    "bi specialist": [],
-    "data scientist": [],
+    "bi specialist": [
+      {
+        "title": "Data & BI Specialist - Business Finance",
+        "company": "NDI Group A/S",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/h1721405",
+        "posted": "2026-12-02",
+        "snippet": "Vil du være med til at bygge det datafundament, som NDI's systemer og beslutninger hviler på? Vi søger en Data & BI Specialist til vores BI-Team, der som en del af vores Business Finance afdeling skal udvikle og drive datalagene i",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Senior BI Specialist med stærk forretningsforståelse til Energi Fyn",
+        "company": "Energi Fyn",
+        "location": "Odense",
+        "url": "https://www.jobindex.dk/vis-job/h1717299",
+        "posted": "2026-11-17",
+        "snippet": "Vil du udvikle beslutningsorienteret rapportering og samtidig være med til at sætte retningen for, hvordan BI anvendes på tværs af Energi Fyn?Som Senior BI Specialist får du en central rolle i at forme retningen for BI på tværs af",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "NGI søger en Business Intelligence Specialist til vores Finance-team",
+        "company": "NGI A/S",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/h1723100",
+        "posted": "2026-12-08",
+        "snippet": "Vil du arbejde med data, analyse og forretningsforståelse i et miljø præget af vækst og udvikling? Så er det måske dig, vi søger.Du får ansvar for at udvikle, automatisere og optimere vores BI arkitektur i Azure og Power BI. Du le",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      }
+    ],
+    "data scientist": [
+      {
+        "title": "Data Scientists (AI) til Forsvarets nye IT-platform",
+        "company": "Forsvaret",
+        "location": "Ballerup",
+        "url": "https://www.jobindex.dk/vis-job/r14116302",
+        "posted": "2026-11-23",
+        "snippet": "Motiveres du af teamwork og opbygning og udvikling af AI i krydsfeltet mellem forretning, data og teknologi?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "part-time"
+      }
+    ],
     "graduate program": []
   }
 }
