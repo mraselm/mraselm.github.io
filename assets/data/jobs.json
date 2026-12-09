@@ -1,11 +1,44 @@
 {
-  "updated": "2026-12-09T05:48:25Z",
+  "updated": "2026-12-09T21:03:29Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
   ],
   "categories": {
     "data analyst": [
+      {
+        "title": "BI & Data Analyst (Microsoft Fabric)",
+        "company": "PHM Danmark ApS",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1718300",
+        "posted": "2026-11-20",
+        "snippet": "Vil du være med til at udvikle det datagrundlag, der driver finansiel rapportering, BI og beslutningsstøtte for nogle af Danmarks største ejendomsinvestorer?Rollen er til dig, der trives i krydsfeltet mellem data, teknologi og for",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Senior Data Analyst",
+        "company": "GN Group",
+        "location": "Ballerup",
+        "url": "https://www.jobindex.dk/vis-job/r14144391",
+        "posted": "2026-12-09",
+        "snippet": "Are you a data engineer who enjoys building reliable data pipelines and helping teams make better use of their data?",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Advanced Data Analyst til Analytics i TV 2",
+        "company": "TV 2 Danmark A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14137420",
+        "posted": "2026-12-04",
+        "snippet": "Advanced Data Analyst til Analytics i TV 2 Er du også vild med data?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
       {
         "title": "BI-/dataanalytikere til at omsætte data til handlingsorienteret indsigt",
         "company": "Forsvarets Efterretningstjeneste",
@@ -38,17 +71,6 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
-      },
-      {
-        "title": "Advanced Data Analyst til Analytics i TV 2",
-        "company": "TV 2 Danmark A/S",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14137420",
-        "posted": "2026-12-04",
-        "snippet": "Advanced Data Analyst til Analytics i TV 2 Er du også vild med data?",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "part-time"
       }
     ],
     "business analyst": [
@@ -208,17 +230,6 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
-      },
-      {
-        "title": "NGI søger en Business Intelligence Specialist til vores Finance-team",
-        "company": "NGI A/S",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/h1723100",
-        "posted": "2026-12-08",
-        "snippet": "Vil du arbejde med data, analyse og forretningsforståelse i et miljø præget af vækst og udvikling? Så er det måske dig, vi søger.Du får ansvar for at udvikle, automatisere og optimere vores BI arkitektur i Azure og Power BI. Du le",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
       }
     ],
     "data scientist": [
@@ -231,7 +242,7 @@
         "snippet": "Motiveres du af teamwork og opbygning og udvikling af AI i krydsfeltet mellem forretning, data og teknologi?",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       }
     ],
     "graduate program": []
