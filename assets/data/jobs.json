@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T03:30:52Z",
+  "updated": "2026-12-11T20:56:01Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -13,6 +13,17 @@
         "url": "https://www.jobindex.dk/vis-job/h1718300",
         "posted": "2026-11-20",
         "snippet": "Vil du være med til at udvikle det datagrundlag, der driver finansiel rapportering, BI og beslutningsstøtte for nogle af Danmarks største ejendomsinvestorer?Rollen er til dig, der trives i krydsfeltet mellem data, teknologi og for",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Cost & Dataspecialist (Data Analyst) – Tilbud, Design & Økonomi",
+        "company": "NCC Danmark",
+        "location": "Søborg",
+        "url": "https://www.jobindex.dk/vis-job/r14149779",
+        "posted": "2026-12-11",
+        "snippet": "Vil du analysere priser fra vores tidligere byggeprojekter og skabe et solidt datagrundlag for nye tilbud og projekter?",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
@@ -51,6 +62,17 @@
         "job_type": "full-time"
       },
       {
+        "title": "Data Analyst - Trust",
+        "company": "Trustpilot A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14130536",
+        "posted": "2026-12-01",
+        "snippet": "At Trustpilot, we're on an incredible journey.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "BI-/dataanalytikere til at omsætte data til handlingsorienteret indsigt",
         "company": "Forsvarets Efterretningstjeneste",
         "location": "Copenhagen",
@@ -68,6 +90,17 @@
         "url": "https://www.jobindex.dk/vis-job/h1720937",
         "posted": "2026-12-01",
         "snippet": "Gør komplekse passagerdata til forståelige indsigter, der dokumenterer DSB’s rejsetal og indtægter.Det bedste ved jobbet er, at der er mange spændende dataopgaver og muligheder for at benytte forskellige metoder og løsninger. Vi h",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Dataanalytikere med stærke Python-kompetencer til Team Risikoanalyser",
+        "company": "",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14147745",
+        "posted": "2026-12-11",
+        "snippet": "Er du drevet af at omsætte komplekse datasæt til præcise risikovurderinger?",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
@@ -193,7 +226,7 @@
         "snippet": "Vil du være med til at udvikle Danmarks største multiforsyningsvirksomhed gennem dybdegående økonomiske analyser, omsætte disse til klare beslutningsgrundlag og udvikle effektive processer og redskaber?Din kerneopgave bliver at væ",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Datadreven forretningsanalytiker med fokus på driftsudvikling",
@@ -204,7 +237,7 @@
         "snippet": "Har du det bedst, når data bliver til bedre beslutninger og smartere drift?",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Studiejob: Junior Analytiker",
@@ -259,17 +292,6 @@
         "url": "https://www.jobindex.dk/vis-job/h1723865",
         "posted": "2026-12-10",
         "snippet": "Kan du lide at stille de rigtige spørgsmål – og finde svarene i tallene? Så er det her måske dit næste studiejob.Du vil i tæt samarbejde med vores analytiker designe og udvikle surveys, analysere medlemsadfærd og markedstrends – f",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "student"
-      },
-      {
-        "title": "Studentermedhjælper til projektøkonomi, data og procesoptimering",
-        "company": "Det Kgl. Bibliotek",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1722966",
-        "posted": "2026-12-08",
-        "snippet": "Har du stærke Excel-kompetencer, en naturlig nysgerrighed for IT-systemer og lyst til at omsætte teori fra dit studie til praksis?Vi søger en struktureret studentermedhjælper, der vil være med til at sikre datakvalitet, skabe økon",
         "lang": "da",
         "source": "jobindex",
         "job_type": "student"
@@ -345,6 +367,17 @@
         "job_type": "full-time"
       },
       {
+        "title": "Senior bioinformatician/data scientist for Research Development and Scientific Support at Copenhagen Hospital Biobank Unit, R...",
+        "company": "Region Hovedstaden",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14148648",
+        "posted": "2026-12-11",
+        "snippet": "We are seeking a highly motivated and versatile senior bioinformatician/data scientists to join our research environment at...",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "Student Data Scientist at Center for Humanities Computing",
         "company": "Aarhus Universitet",
         "location": "Aarhus",
@@ -362,28 +395,6 @@
         "url": "https://www.jobindex.dk/vis-job/r14147407",
         "posted": "2026-12-10",
         "snippet": "Join our collaborative team at Danske Bank, where we estimate loan losses under stress scenarios.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Data Scientist (Internship)",
-        "company": "",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14135314",
-        "posted": "2026-12-03",
-        "snippet": "Hoopoz is an agentic AI lab working on online compliance and market intelligence.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Data Science Manager Specialist",
-        "company": "LEGO System A/S",
-        "location": "Billund",
-        "url": "https://www.jobindex.dk/vis-job/r14135983",
-        "posted": "2026-12-03",
-        "snippet": "Just imagine turning manufacturing data into smarter decisions that improve how our production machinery performs.",
         "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
