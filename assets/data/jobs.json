@@ -1,11 +1,33 @@
 {
-  "updated": "2026-12-10T09:40:26Z",
+  "updated": "2026-12-11T03:30:52Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
   ],
   "categories": {
     "data analyst": [
+      {
+        "title": "BI & Data Analyst (Microsoft Fabric)",
+        "company": "PHM Danmark ApS",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1718300",
+        "posted": "2026-11-20",
+        "snippet": "Vil du være med til at udvikle det datagrundlag, der driver finansiel rapportering, BI og beslutningsstøtte for nogle af Danmarks største ejendomsinvestorer?Rollen er til dig, der trives i krydsfeltet mellem data, teknologi og for",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Student Worker Data Analyst, AID",
+        "company": "GN Group",
+        "location": "Ballerup",
+        "url": "https://www.jobindex.dk/vis-job/r14146740",
+        "posted": "2026-12-10",
+        "snippet": "We are looking for a curious and motivated Student Assistant to join our BI, Reporting & Analytics team.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
       {
         "title": "Senior Data Analyst",
         "company": "GN Group",
@@ -14,6 +36,17 @@
         "posted": "2026-12-09",
         "snippet": "Are you a data engineer who enjoys building reliable data pipelines and helping teams make better use of their data?",
         "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Advanced Data Analyst til Analytics i TV 2",
+        "company": "TV 2 Danmark A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14137420",
+        "posted": "2026-12-04",
+        "snippet": "Advanced Data Analyst til Analytics i TV 2 Er du også vild med data?",
+        "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
       },
@@ -51,29 +84,51 @@
         "job_type": "full-time"
       },
       {
-        "title": "BI & Data Analyst (Microsoft Fabric)",
-        "company": "PHM Danmark ApS",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1718300",
-        "posted": "2026-11-20",
-        "snippet": "Vil du være med til at udvikle det datagrundlag, der driver finansiel rapportering, BI og beslutningsstøtte for nogle af Danmarks største ejendomsinvestorer?Rollen er til dig, der trives i krydsfeltet mellem data, teknologi og for",
+        "title": "Studiejob: Junior Analytiker",
+        "company": "Krifa",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/h1723865",
+        "posted": "2026-12-10",
+        "snippet": "Kan du lide at stille de rigtige spørgsmål – og finde svarene i tallene? Så er det her måske dit næste studiejob.Du vil i tæt samarbejde med vores analytiker designe og udvikle surveys, analysere medlemsadfærd og markedstrends – f",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
-      },
-      {
-        "title": "Advanced Data Analyst til Analytics i TV 2",
-        "company": "TV 2 Danmark A/S",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14137420",
-        "posted": "2026-12-04",
-        "snippet": "Advanced Data Analyst til Analytics i TV 2 Er du også vild med data?",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "student"
       }
     ],
     "business analyst": [
+      {
+        "title": "Digital Business Analyst - Mæglerportalen (B2B), Commercial Lines DK",
+        "company": "Tryg Forsikring A/S",
+        "location": "Ballerup",
+        "url": "https://www.jobindex.dk/vis-job/h1721819",
+        "posted": "2026-12-03",
+        "snippet": "Vil du være med til at digitalisere fremtidens løsninger til forsikringsmæglere?Din vigtigste opgave bliver at sikre, at idéer og forretningsbehov omsættes til gennemarbejdede features, user stories og acceptkriterier med høj kval",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "AI Business Analyst",
+        "company": "PensionDanmark",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1720485",
+        "posted": "2026-11-30",
+        "snippet": "Vil du omsætte forretningens behov til AI-løsninger, der skaber værdi og bliver brugt?Vi har allerede AI-løsninger i produktion og vil nu bringe teknologien ud i flere dele af PensionDanmark. Du følger initiativerne hele vejen, dr",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Business Analyst med stærk AI-profil til 12-måneders barselsvikariat",
+        "company": "Dansk Retursystem A/S",
+        "location": "Taastrup",
+        "url": "https://www.jobindex.dk/vis-job/h1717135",
+        "posted": "2026-11-17",
+        "snippet": "Vil du omsætte AI og data til indsigt og løsninger, der gør en reel forskel for forretningen? Og har du samtidig erfaring med at bruge AI til at skabe smartere analyser, effektivisere arbejdsgange og gøre data mere tilgængeligt i",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
       {
         "title": "Senior Business Analyst - AI solutions (FinCrime prevention)",
         "company": "Danske Bank",
@@ -86,12 +141,45 @@
         "job_type": "full-time"
       },
       {
+        "title": "Global BMS01 Business Analyst",
+        "company": "Novo",
+        "location": "Taastrup",
+        "url": "https://www.jobindex.dk/vis-job/r14141149",
+        "posted": "2026-12-07",
+        "snippet": "In this role, you will be the link between our manufacturing sites and the IT product team behind the Building Management Solution, the...",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "Senior Business Analyst / Projektleder til AI & Data Innovation i Danica",
         "company": "Danske Bank",
         "location": "Denmark",
         "url": "https://www.jobindex.dk/vis-job/r14136255",
         "posted": "2026-12-04",
         "snippet": "Vil du være med til at omsætte AI og data til løsninger, der gør en reel forskel for kunder, medarbejdere og forretningen i Danica?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Chapter Lead for Business Analyst in Archive",
+        "company": "Danske Bank",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/r14135578",
+        "posted": "2026-12-03",
+        "snippet": "You will join a cross-functional area spanning 11 teams and core domains including Fees, Interest, Tax Reporting, and Customer Communication.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Business Analyst/Sagsbehandler til Studie- og udviklingssektionen",
+        "company": "Forsvaret",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14128266",
+        "posted": "2026-11-30",
+        "snippet": "Vil du arbejde med datadrevne analyser og forligsudvikling inden for nogle af Forsvarets mest aktuelle og strategisk vigtige områder?",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
@@ -119,70 +207,15 @@
         "job_type": "full-time"
       },
       {
-        "title": "Digital Business Analyst - Mæglerportalen (B2B), Commercial Lines DK",
-        "company": "Tryg Forsikring A/S",
-        "location": "Ballerup",
-        "url": "https://www.jobindex.dk/vis-job/h1721819",
-        "posted": "2026-12-03",
-        "snippet": "Vil du være med til at digitalisere fremtidens løsninger til forsikringsmæglere?Din vigtigste opgave bliver at sikre, at idéer og forretningsbehov omsættes til gennemarbejdede features, user stories og acceptkriterier med høj kval",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "part-time"
-      },
-      {
-        "title": "AI Business Analyst",
-        "company": "PensionDanmark",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1720485",
-        "posted": "2026-11-30",
-        "snippet": "Vil du omsætte forretningens behov til AI-løsninger, der skaber værdi og bliver brugt?Vi har allerede AI-løsninger i produktion og vil nu bringe teknologien ud i flere dele af PensionDanmark. Du følger initiativerne hele vejen, dr",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "part-time"
-      },
-      {
-        "title": "Business Analyst med stærk AI-profil til 12-måneders barselsvikariat",
-        "company": "Dansk Retursystem A/S",
-        "location": "Taastrup",
-        "url": "https://www.jobindex.dk/vis-job/h1717135",
-        "posted": "2026-11-17",
-        "snippet": "Vil du omsætte AI og data til indsigt og løsninger, der gør en reel forskel for forretningen? Og har du samtidig erfaring med at bruge AI til at skabe smartere analyser, effektivisere arbejdsgange og gøre data mere tilgængeligt i",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "part-time"
-      },
-      {
-        "title": "Global BMS01 Business Analyst",
-        "company": "Novo",
-        "location": "Taastrup",
-        "url": "https://www.jobindex.dk/vis-job/r14141149",
-        "posted": "2026-12-07",
-        "snippet": "In this role, you will be the link between our manufacturing sites and the IT product team behind the Building Management Solution, the...",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "part-time"
-      },
-      {
-        "title": "Chapter Lead for Business Analyst in Archive",
-        "company": "Danske Bank",
+        "title": "Studiejob: Junior Analytiker",
+        "company": "Krifa",
         "location": "Aarhus",
-        "url": "https://www.jobindex.dk/vis-job/r14135578",
-        "posted": "2026-12-03",
-        "snippet": "You will join a cross-functional area spanning 11 teams and core domains including Fees, Interest, Tax Reporting, and Customer Communication.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "part-time"
-      },
-      {
-        "title": "Business Analyst/Sagsbehandler til Studie- og udviklingssektionen",
-        "company": "Forsvaret",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14128266",
-        "posted": "2026-11-30",
-        "snippet": "Vil du arbejde med datadrevne analyser og forligsudvikling inden for nogle af Forsvarets mest aktuelle og strategisk vigtige områder?",
+        "url": "https://www.jobindex.dk/vis-job/h1723865",
+        "posted": "2026-12-10",
+        "snippet": "Kan du lide at stille de rigtige spørgsmål – og finde svarene i tallene? Så er det her måske dit næste studiejob.Du vil i tæt samarbejde med vores analytiker designe og udvikle surveys, analysere medlemsadfærd og markedstrends – f",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "student"
       }
     ],
     "business intelligence": [
@@ -220,6 +253,17 @@
         "job_type": "full-time"
       },
       {
+        "title": "Studiejob: Junior Analytiker",
+        "company": "Krifa",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/h1723865",
+        "posted": "2026-12-10",
+        "snippet": "Kan du lide at stille de rigtige spørgsmål – og finde svarene i tallene? Så er det her måske dit næste studiejob.Du vil i tæt samarbejde med vores analytiker designe og udvikle surveys, analysere medlemsadfærd og markedstrends – f",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
+      },
+      {
         "title": "Studentermedhjælper til projektøkonomi, data og procesoptimering",
         "company": "Det Kgl. Bibliotek",
         "location": "Copenhagen",
@@ -253,6 +297,17 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
+      },
+      {
+        "title": "Studiejob: Junior Analytiker",
+        "company": "Krifa",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/h1723865",
+        "posted": "2026-12-10",
+        "snippet": "Kan du lide at stille de rigtige spørgsmål – og finde svarene i tallene? Så er det her måske dit næste studiejob.Du vil i tæt samarbejde med vores analytiker designe og udvikle surveys, analysere medlemsadfærd og markedstrends – f",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
       }
     ],
     "data scientist": [
@@ -286,6 +341,28 @@
         "posted": "2026-11-16",
         "snippet": "Vil du bygge AI-løsninger, der skaber målbare resultater i praksis? Og hvad nu, hvis den bedste løsning er den, ingen har bedt om endnu?Som Senior AI Engineer får du en central rolle i at designe, udvikle og idriftsætte GenAI- og",
         "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Student Data Scientist at Center for Humanities Computing",
+        "company": "Aarhus Universitet",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/r14147546",
+        "posted": "2026-12-10",
+        "snippet": "Center for Humanities Computing (CHC) has openings for student data scientists to work on and support ongoing research projects.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Senior Data Scientist for Credit Portfolio Stress Testing (GenAI Experience)",
+        "company": "Danske Bank",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14147407",
+        "posted": "2026-12-10",
+        "snippet": "Join our collaborative team at Danske Bank, where we estimate loan losses under stress scenarios.",
+        "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
       },
@@ -376,6 +453,17 @@
         "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
+      },
+      {
+        "title": "Studiejob: Junior Analytiker",
+        "company": "Krifa",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/h1723865",
+        "posted": "2026-12-10",
+        "snippet": "Kan du lide at stille de rigtige spørgsmål – og finde svarene i tallene? Så er det her måske dit næste studiejob.Du vil i tæt samarbejde med vores analytiker designe og udvikle surveys, analysere medlemsadfærd og markedstrends – f",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
       }
     ],
     "graduate program": []
