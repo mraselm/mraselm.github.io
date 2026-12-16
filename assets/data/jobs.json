@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T01:13:59Z",
+  "updated": "2026-12-16T12:28:36Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -104,9 +104,31 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
+      },
+      {
+        "title": "Studentermedhjælper som Tech-analytiker i Forsvarets Efterretningstjeneste",
+        "company": "Forsvarets Efterretningstjeneste",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1725470",
+        "posted": "2026-12-16",
+        "snippet": "Er du i gang med din kandidat indenfor et naturvidenskabeligt eller teknisk felt, og lyder det spændende at arbejde med nye teknologier i en efterretningstjeneste?Dine opgaver kommer til at fokusere på at indsamle og videreformidl",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
       }
     ],
     "business analyst": [
+      {
+        "title": "Debitorkonsulent, Business Analyst – ØS Indsigt",
+        "company": "EG A/S",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/h1725508",
+        "posted": "2026-12-16",
+        "snippet": "Brug din erfaring fra kommunal debitoradministration til at forme ØS Indsigt og skabe løsninger, der gør en mærkbar forskel i kommunernes hverdag.Du bliver en del af et team af dygtige og engagerede kolleger, som rådgiver kommuner",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
       {
         "title": "Digital Business Analyst - Mæglerportalen (B2B), Commercial Lines DK",
         "company": "Tryg Forsikring A/S",
@@ -143,11 +165,11 @@
       {
         "title": "Business Analyst til Operations & Client Solutions i Fund Management",
         "company": "Forca A/S",
-        "location": "Denmark",
+        "location": "Hellerup",
         "url": "https://www.jobindex.dk/vis-job/r14155077",
         "posted": "2026-12-15",
-        "snippet": "",
-        "lang": "en",
+        "snippet": "Er du analytisk stærk, og kan du omsætte komplekse kundebehov til effektive løsninger?",
+        "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
       },
@@ -185,17 +207,6 @@
         "job_type": "full-time"
       },
       {
-        "title": "Global BMS01 Business Analyst",
-        "company": "Novo",
-        "location": "Taastrup",
-        "url": "https://www.jobindex.dk/vis-job/r14141149",
-        "posted": "2026-12-07",
-        "snippet": "In this role, you will be the link between our manufacturing sites and the IT product team behind the Building Management Solution, the...",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
         "title": "Senior Business Analyst / Projektleder til AI & Data Innovation i Danica",
         "company": "Danske Bank",
         "location": "Denmark",
@@ -216,6 +227,17 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
+      },
+      {
+        "title": "Studentermedhjælper som Tech-analytiker i Forsvarets Efterretningstjeneste",
+        "company": "Forsvarets Efterretningstjeneste",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1725470",
+        "posted": "2026-12-16",
+        "snippet": "Er du i gang med din kandidat indenfor et naturvidenskabeligt eller teknisk felt, og lyder det spændende at arbejde med nye teknologier i en efterretningstjeneste?Dine opgaver kommer til at fokusere på at indsamle og videreformidl",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
       }
     ],
     "business intelligence": [
@@ -253,12 +275,23 @@
         "job_type": "full-time"
       },
       {
-        "title": "Student til data og digitale løsninger",
-        "company": "Vurderingsstyrelsen",
-        "location": "Frederiksberg",
-        "url": "https://www.jobindex.dk/vis-job/h1724798",
-        "posted": "2026-12-14",
-        "snippet": "Vil du have praksiserfaring med generalistopgaver i centraladministrationen? Søger du faglige udfordringer, forskellige opgaver og en høj grad af autonomi på en arbejdsplads med mangeartede opgaver og højt til loftet? Så søger vi",
+        "title": "Studentermedhjælper til Glyptotekets forskningsafdeling – Bibliotek og arkiv",
+        "company": "Ny Carlsberg Glyptotek",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1725737",
+        "posted": "2026-12-16",
+        "snippet": "Har du interesse for kunsthistorie, fotografisk dokumentation og arkivarbejde? Få en spændende rolle i arbejdet med at bevare og registrere en unik fotosamling.Du skal bl.a. håndtere fotobestillinger, katalogisere digitale fotogra",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
+      },
+      {
+        "title": "Studentermedhjælper som Tech-analytiker i Forsvarets Efterretningstjeneste",
+        "company": "Forsvarets Efterretningstjeneste",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1725470",
+        "posted": "2026-12-16",
+        "snippet": "Er du i gang med din kandidat indenfor et naturvidenskabeligt eller teknisk felt, og lyder det spændende at arbejde med nye teknologier i en efterretningstjeneste?Dine opgaver kommer til at fokusere på at indsamle og videreformidl",
         "lang": "da",
         "source": "jobindex",
         "job_type": "student"
@@ -275,6 +308,28 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
+      },
+      {
+        "title": "Studentermedhjælper til Glyptotekets forskningsafdeling – Bibliotek og arkiv",
+        "company": "Ny Carlsberg Glyptotek",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1725737",
+        "posted": "2026-12-16",
+        "snippet": "Har du interesse for kunsthistorie, fotografisk dokumentation og arkivarbejde? Få en spændende rolle i arbejdet med at bevare og registrere en unik fotosamling.Du skal bl.a. håndtere fotobestillinger, katalogisere digitale fotogra",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
+      },
+      {
+        "title": "Studentermedhjælper som Tech-analytiker i Forsvarets Efterretningstjeneste",
+        "company": "Forsvarets Efterretningstjeneste",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1725470",
+        "posted": "2026-12-16",
+        "snippet": "Er du i gang med din kandidat indenfor et naturvidenskabeligt eller teknisk felt, og lyder det spændende at arbejde med nye teknologier i en efterretningstjeneste?Dine opgaver kommer til at fokusere på at indsamle og videreformidl",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
       }
     ],
     "data scientist": [
@@ -334,6 +389,17 @@
         "job_type": "full-time"
       },
       {
+        "title": "Scale AI as a Senior AI Engineer at Norlys",
+        "company": "Norlys",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1725537",
+        "posted": "2026-12-16",
+        "snippet": "As part of the AI team, you will help shape the future of Norlys.As a Senior AI Engineer, you will not only build, you will help set direction. You will make architectural decisions for our AI services, help shape the engineering",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "AI Engineer",
         "company": "DANISH CROWN A/S",
         "location": "Randers",
@@ -378,15 +444,26 @@
         "job_type": "full-time"
       },
       {
-        "title": "AI-udvikler / AI Engineer",
-        "company": "Krifa",
-        "location": "Aarhus",
-        "url": "https://www.jobindex.dk/vis-job/h1718437",
-        "posted": "2026-11-20",
-        "snippet": "Vil du bygge AI-løsninger, der kommer videre end prototypen og gør en forskel i hverdagen?Du bliver en del af vores nye afdeling Servicetransformation og teamet Intelligent Serviceudvikling. Her får du mulighed for at arbejde med",
+        "title": "Product Owner til Data Science og AI: Sæt retning for fremtidens datadrevne energisystem",
+        "company": "Energinet",
+        "location": "Fredericia",
+        "url": "https://www.jobindex.dk/vis-job/h1725740",
+        "posted": "2026-12-16",
+        "snippet": "Vil du være med til at definere, hvordan Data Science og AI kan skabe værdi i fremtidens energisystem?Som Product Owner for vores to Data Science-teams får du en central rolle i at udvikle datadrevne løsninger, der understøtter dr",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
+      },
+      {
+        "title": "Studentermedhjælper som Tech-analytiker i Forsvarets Efterretningstjeneste",
+        "company": "Forsvarets Efterretningstjeneste",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1725470",
+        "posted": "2026-12-16",
+        "snippet": "Er du i gang med din kandidat indenfor et naturvidenskabeligt eller teknisk felt, og lyder det spændende at arbejde med nye teknologier i en efterretningstjeneste?Dine opgaver kommer til at fokusere på at indsamle og videreformidl",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
       }
     ],
     "graduate program": []
