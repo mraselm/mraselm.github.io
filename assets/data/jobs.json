@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:28:36Z",
+  "updated": "2026-12-16T21:45:38Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -14,6 +14,17 @@
         "posted": "2026-12-14",
         "snippet": "Vil du analysere priser fra vores tidligere byggeprojekter og skabe et solidt datagrundlag for nye tilbud og projekter?Du får ansvar for at bearbejde, indsamle, strukturere, kvalitetssikre og vedligeholde afdelingens data og erfar",
         "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Analyst (FCP)",
+        "company": "Lunar A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14156610",
+        "posted": "2026-12-16",
+        "snippet": "Banking hasn't changed much in decades.",
+        "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
       },
@@ -47,17 +58,6 @@
         "posted": "2026-12-04",
         "snippet": "Advanced Data Analyst til Analytics i TV 2 Er du også vild med data?",
         "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Data Analyst - Trust",
-        "company": "Trustpilot A/S",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14130536",
-        "posted": "2026-12-01",
-        "snippet": "At Trustpilot, we're on an incredible journey.",
-        "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
       },
@@ -159,6 +159,17 @@
         "posted": "2026-11-17",
         "snippet": "Vil du omsætte AI og data til indsigt og løsninger, der gør en reel forskel for forretningen? Og har du samtidig erfaring med at bruge AI til at skabe smartere analyser, effektivisere arbejdsgange og gøre data mere tilgængeligt i",
         "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "HR / IT Business Analyst",
+        "company": "Novo",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14157708",
+        "posted": "2026-12-16",
+        "snippet": "Use your ServiceNow expertise to improve how employees and service centres use askHR, Novo’s global HR portal.",
+        "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
       },
@@ -310,6 +321,17 @@
         "job_type": "full-time"
       },
       {
+        "title": "BI Specialist",
+        "company": "ISS Facility Services A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14157534",
+        "posted": "2026-12-16",
+        "snippet": "Vil du omsætte data til værdifuld indsigt, der gør en forskel for både vores kunder og forretning?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "Studentermedhjælper til Glyptotekets forskningsafdeling – Bibliotek og arkiv",
         "company": "Ny Carlsberg Glyptotek",
         "location": "Copenhagen",
@@ -439,17 +461,6 @@
         "url": "https://www.jobindex.dk/vis-job/h1722318",
         "posted": "2026-12-04",
         "snippet": "Du vil arbejde med konkrete muligheder på tværs af Semler Gruppen, herunder automatisering af processer, bedre beslutningsstøtte og nye kunde- og medarbejderoplevelser. Vi søger én, der drives af at levere forretningsværdi og -løs",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Product Owner til Data Science og AI: Sæt retning for fremtidens datadrevne energisystem",
-        "company": "Energinet",
-        "location": "Fredericia",
-        "url": "https://www.jobindex.dk/vis-job/h1725740",
-        "posted": "2026-12-16",
-        "snippet": "Vil du være med til at definere, hvordan Data Science og AI kan skabe værdi i fremtidens energisystem?Som Product Owner for vores to Data Science-teams får du en central rolle i at udvikle datadrevne løsninger, der understøtter dr",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
