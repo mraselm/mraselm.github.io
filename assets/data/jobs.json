@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:45:38Z",
+  "updated": "2026-12-17T02:27:43Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -355,17 +355,6 @@
       }
     ],
     "data scientist": [
-      {
-        "title": "Data Scientist, Optimisation & Operations Research",
-        "company": "BESTSELLER",
-        "location": "Aarhus",
-        "url": "https://www.jobindex.dk/vis-job/h1720067",
-        "posted": "2026-11-27",
-        "snippet": "Today, more than 6 million store replenishment decisions are made daily in BESTSELLER. We're developing a new approach to replenishment, combining probabilistic demand forecasting with an economic decision engine to optimise daily",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
       {
         "title": "Data Scientist / Software Engineer Wanted for Development of Webshop and Internal Systems at Schmiedmann, Specialist in BMW &...",
         "company": "Schmiedmann A/S",
