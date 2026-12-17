@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:54:08Z",
+  "updated": "2026-12-17T16:37:07Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -70,7 +70,7 @@
         "snippet": "Er du drevet af at omsætte komplekse datasæt til præcise risikovurderinger? Vil du være med til at sikre den grønne omstilling gennem avancerede statistiske modeller? Vi søger 2-3 analytisk stærke profiler, som kan bringe avancere",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Dataanalytiker til Red Barnets nationale arbejde",
@@ -81,7 +81,7 @@
         "snippet": "Vi søger lige nu en dataanalytiker med viden om digitale platforme og værktøjer, der kan styrke vores arbejde på det digitale område.Du skal blandt andet arbejde med at monitorere og dokumentere ulovligt og krænkende indhold onlin",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "BI-/dataanalytikere til at omsætte data til handlingsorienteret indsigt",
@@ -92,7 +92,7 @@
         "snippet": "Vil du være med til at omsætte rå forretningsdata til handlingsorienteret indsigt, der understøtter FE's operative ledelse og styrker beslutningsgrundlaget for beslutninger, der kan være afgørende for Danmarks sikkerhed?Dine opgav",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Dataanalytiker - skab indsigt i passagerdata og indtægter i DSB",
@@ -103,7 +103,7 @@
         "snippet": "Gør komplekse passagerdata til forståelige indsigter, der dokumenterer DSB’s rejsetal og indtægter.Det bedste ved jobbet er, at der er mange spændende dataopgaver og muligheder for at benytte forskellige metoder og løsninger. Vi h",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       }
     ],
     "business analyst": [
@@ -116,7 +116,7 @@
         "snippet": "Vil du tæt på den kommercielle forretning og bruge tal og analyser til mere end bare rapportering?Du får en rolle med en god kombination af klassisk Finance, analyse og reel kontakt med forretningen. Hovedparten af dit fokus blive",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Debitorkonsulent, Business Analyst – ØS Indsigt",
@@ -127,7 +127,7 @@
         "snippet": "Brug din erfaring fra kommunal debitoradministration til at forme ØS Indsigt og skabe løsninger, der gør en mærkbar forskel i kommunernes hverdag.Du bliver en del af et team af dygtige og engagerede kolleger, som rådgiver kommuner",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Digital Business Analyst - Mæglerportalen (B2B), Commercial Lines DK",
@@ -138,7 +138,7 @@
         "snippet": "Vil du være med til at digitalisere fremtidens løsninger til forsikringsmæglere?Din vigtigste opgave bliver at sikre, at idéer og forretningsbehov omsættes til gennemarbejdede features, user stories og acceptkriterier med høj kval",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "AI Business Analyst",
@@ -149,7 +149,7 @@
         "snippet": "Vil du omsætte forretningens behov til AI-løsninger, der skaber værdi og bliver brugt?Vi har allerede AI-løsninger i produktion og vil nu bringe teknologien ud i flere dele af PensionDanmark. Du følger initiativerne hele vejen, dr",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Business Analyst med stærk AI-profil til 12-måneders barselsvikariat",
@@ -160,7 +160,7 @@
         "snippet": "Vil du omsætte AI og data til indsigt og løsninger, der gør en reel forskel for forretningen? Og har du samtidig erfaring med at bruge AI til at skabe smartere analyser, effektivisere arbejdsgange og gøre data mere tilgængeligt i",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Business Analyst - Master Data & Product Content",
@@ -171,7 +171,7 @@
         "snippet": "Vil du være med til at forme fremtidens Master Data-platform i Salling Group?",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "HR / IT Business Analyst",
@@ -182,7 +182,7 @@
         "snippet": "Use your ServiceNow expertise to improve how employees and service centres use askHR, Novo’s global HR portal.",
         "lang": "en",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Business Analyst til Operations & Client Solutions i Fund Management",
@@ -193,7 +193,18 @@
         "snippet": "Er du analytisk stærk, og kan du omsætte komplekse kundebehov til effektive løsninger?",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
+      },
+      {
+        "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
+        "company": "",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14154136",
+        "posted": "2026-12-15",
+        "snippet": "",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
       },
       {
         "title": "Senior Business Analyst - AI solutions (FinCrime prevention)",
@@ -204,7 +215,7 @@
         "snippet": "Are you curious about how AI can solve real business problems, and skilled at turning complex needs into clear, workable solutions?",
         "lang": "en",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Senior Business Analyst / Projektleder til AI & Data Innovation i Danica",
@@ -215,34 +226,43 @@
         "snippet": "Vil du være med til at omsætte AI og data til løsninger, der gør en reel forskel for kunder, medarbejdere og forretningen i Danica?",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
+      },
+      {
+        "title": "Forretningsanalytikere til krydsfeltet mellem forretning, it og lovgivning",
+        "company": "Politi",
+        "location": "Glostrup",
+        "url": "https://www.jobindex.dk/vis-job/h1726141",
+        "posted": "2026-12-17",
+        "snippet": "Har du lyst til at arbejde med et af politiets ældre og vigtigste it-systemer og bidrage til at sætte retningen for dets modernisering?Politiet er afhængig af en solid it-understøttelse for at kunne løse sine kerneopgaver. Derfor",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Forretningsanalytiker til Operativ Teknologi",
+        "company": "Politi",
+        "location": "Glostrup",
+        "url": "https://www.jobindex.dk/vis-job/h1726026",
+        "posted": "2026-12-17",
+        "snippet": "Vil du være med til at gøre en forskel for politiets grænsekontrol og internationale samarbejde gennem effektivisering, automatisering og digitalisering?Du bliver en central drivkraft i udviklingen og forvaltningen af operative IT",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Datadreven forretningsanalytiker med fokus på driftsudvikling",
+        "company": "Familieretshuset",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14127674",
+        "posted": "2026-11-30",
+        "snippet": "Har du det bedst, når data bliver til bedre beslutninger og smartere drift?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
       }
     ],
     "business intelligence": [
-      {
-        "title": "Studentermedhjælper til Glyptotekets forskningsafdeling – Bibliotek og arkiv",
-        "company": "Ny Carlsberg Glyptotek",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1725737",
-        "posted": "2026-12-16",
-        "snippet": "Har du interesse for kunsthistorie, fotografisk dokumentation og arkivarbejde? Få en spændende rolle i arbejdet med at bevare og registrere en unik fotosamling.Du skal bl.a. håndtere fotobestillinger, katalogisere digitale fotogra",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "student"
-      },
-      {
-        "title": "Studentermedhjælper som Tech-analytiker i Forsvarets Efterretningstjeneste",
-        "company": "Forsvarets Efterretningstjeneste",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1725470",
-        "posted": "2026-12-16",
-        "snippet": "Er du i gang med din kandidat indenfor et naturvidenskabeligt eller teknisk felt, og lyder det spændende at arbejde med nye teknologier i en efterretningstjeneste?Dine opgaver kommer til at fokusere på at indsamle og videreformidl",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "student"
-      }
-    ],
-    "bi specialist": [
       {
         "title": "NGI søger en Business Intelligence Specialist til vores Finance-team",
         "company": "NGI A/S",
@@ -255,29 +275,86 @@
         "job_type": "full-time"
       },
       {
-        "title": "Studentermedhjælper til Glyptotekets forskningsafdeling – Bibliotek og arkiv",
-        "company": "Ny Carlsberg Glyptotek",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1725737",
-        "posted": "2026-12-16",
-        "snippet": "Har du interesse for kunsthistorie, fotografisk dokumentation og arkivarbejde? Få en spændende rolle i arbejdet med at bevare og registrere en unik fotosamling.Du skal bl.a. håndtere fotobestillinger, katalogisere digitale fotogra",
+        "title": "Sr. BI Analyst (Data Engineering)",
+        "company": "LEGO System A/S",
+        "location": "Billund",
+        "url": "https://www.jobindex.dk/vis-job/r14131554",
+        "posted": "2026-12-01",
+        "snippet": "Are you passionate about transforming data into business value?",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      }
+    ],
+    "bi specialist": [
+      {
+        "title": "Data & BI Specialist - Business Finance",
+        "company": "NDI Group A/S",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/h1721405",
+        "posted": "2026-12-02",
+        "snippet": "Vil du være med til at bygge det datafundament, som NDI's systemer og beslutninger hviler på? Vi søger en Data & BI Specialist til vores BI-Team, der som en del af vores Business Finance afdeling skal udvikle og drive datalagene i",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "student"
+        "job_type": "full-time"
       },
       {
-        "title": "Studentermedhjælper som Tech-analytiker i Forsvarets Efterretningstjeneste",
-        "company": "Forsvarets Efterretningstjeneste",
+        "title": "BI Specialist",
+        "company": "ISS Facility Services A/S",
         "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1725470",
+        "url": "https://www.jobindex.dk/vis-job/r14157534",
         "posted": "2026-12-16",
-        "snippet": "Er du i gang med din kandidat indenfor et naturvidenskabeligt eller teknisk felt, og lyder det spændende at arbejde med nye teknologier i en efterretningstjeneste?Dine opgaver kommer til at fokusere på at indsamle og videreformidl",
+        "snippet": "Vil du omsætte data til værdifuld indsigt, der gør en forskel for både vores kunder og forretning?",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "student"
+        "job_type": "full-time"
       }
     ],
     "data scientist": [
+      {
+        "title": "Data Scientist til udvikling af datadrevne løsninger",
+        "company": "LB Forsikring",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1725128",
+        "posted": "2026-12-15",
+        "snippet": "Hvad sker der med lønsomheden i en forsikringsportefølje, hvis der kommer flere skader end forventet?Hos os får du lov til både at undersøge den slags spørgsmål i data og bygge værktøjer, så kollegerne selv kan udforske svarene. S",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Scientist / Software Engineer Wanted for Development of Webshop and Internal Systems at Schmiedmann, Specialist in BMW &...",
+        "company": "Schmiedmann A/S",
+        "location": "Odense",
+        "url": "https://www.jobindex.dk/vis-job/r14153010",
+        "posted": "2026-12-15",
+        "snippet": "Schmiedmann Odense A/S is seeking a Data Scientist / Software Engineer to develop our webshop and internal systems.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Senior bioinformatician/data scientist for Research Development and Scientific Support at Copenhagen Hospital Biobank Unit, R...",
+        "company": "Region Hovedstaden",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14148648",
+        "posted": "2026-12-11",
+        "snippet": "We are seeking a highly motivated and versatile senior bioinformatician/data scientists to join our research environment at...",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Student Data Scientist at Center for Humanities Computing",
+        "company": "Aarhus Universitet",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/r14147546",
+        "posted": "2026-12-10",
+        "snippet": "Center for Humanities Computing (CHC) has openings for student data scientists to work on and support ongoing research projects.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
       {
         "title": "Senior Data Scientist for Credit Portfolio Stress Testing (GenAI Experience)",
         "company": "Danske Bank",
@@ -287,7 +364,7 @@
         "snippet": "Join our collaborative team at Danske Bank, where we estimate loan losses under stress scenarios.",
         "lang": "en",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Scale AI as a Senior AI Engineer at Norlys",
@@ -298,7 +375,7 @@
         "snippet": "As part of the AI team, you will help shape the future of Norlys.As a Senior AI Engineer, you will not only build, you will help set direction. You will make architectural decisions for our AI services, help shape the engineering",
         "lang": "en",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "AI Engineer",
@@ -309,18 +386,7 @@
         "snippet": "Join Danish Crown as AI Engineer and help build the platform behind our AI ambitions across the Group. You will build enterprise AI applications and agents – and keep them secure, stable and running in production.You will develop",
         "lang": "en",
         "source": "jobindex",
-        "job_type": "part-time"
-      },
-      {
-        "title": "AI Engineer: Byg AI-løsninger som understøtter Danmarks energiinfrastruktur",
-        "company": "Energinet",
-        "location": "Fredericia",
-        "url": "https://www.jobindex.dk/vis-job/h1723177",
-        "posted": "2026-12-08",
-        "snippet": "Vil du omsætte de nyeste muligheder inden for AI og machine learning til løsninger, der gør en reel forskel og være med til at forme, hvordan vi bruger AI i Energinet?Du får mulighed for at styrke vores engineering-kompetencer og",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Team Lead for AI Engineering",
@@ -331,7 +397,7 @@
         "snippet": "Vil du stå i spidsen for et stærkt AI Engineering-team og være med til at forme, hvordan GF Forsikring omsætter generativ AI til løsninger, der gør en reel forskel?Rollen ligger i krydsfeltet mellem mennesker, teknologi og forretn",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Robotics Vision & AI Engineer",
@@ -342,7 +408,7 @@
         "snippet": "Do you want to turn advanced computer vision and AI into reliable, scalable airport automation products?You will collaborate with colleagues across software, robotics, controls, mechanical and electrical engineering to transform p",
         "lang": "en",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Forward Deployed AI Engineer til Semler IT",
@@ -353,7 +419,7 @@
         "snippet": "Du vil arbejde med konkrete muligheder på tværs af Semler Gruppen, herunder automatisering af processer, bedre beslutningsstøtte og nye kunde- og medarbejderoplevelser. Vi søger én, der drives af at levere forretningsværdi og -løs",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       }
     ],
     "graduate program": []
