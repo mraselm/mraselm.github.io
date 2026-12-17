@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:37:07Z",
+  "updated": "2026-12-17T21:15:21Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -60,50 +60,6 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
-      },
-      {
-        "title": "Dataanalytikere med stærke Python-kompetencer til Team Risikoanalyser",
-        "company": "Styrelsen for Grøn Arealomlægning og Vandmiljø",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1725282",
-        "posted": "2026-12-15",
-        "snippet": "Er du drevet af at omsætte komplekse datasæt til præcise risikovurderinger? Vil du være med til at sikre den grønne omstilling gennem avancerede statistiske modeller? Vi søger 2-3 analytisk stærke profiler, som kan bringe avancere",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Dataanalytiker til Red Barnets nationale arbejde",
-        "company": "Red Barnet",
-        "location": "Frederiksberg",
-        "url": "https://www.jobindex.dk/vis-job/h1725211",
-        "posted": "2026-12-15",
-        "snippet": "Vi søger lige nu en dataanalytiker med viden om digitale platforme og værktøjer, der kan styrke vores arbejde på det digitale område.Du skal blandt andet arbejde med at monitorere og dokumentere ulovligt og krænkende indhold onlin",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "BI-/dataanalytikere til at omsætte data til handlingsorienteret indsigt",
-        "company": "Forsvarets Efterretningstjeneste",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1722566",
-        "posted": "2026-12-07",
-        "snippet": "Vil du være med til at omsætte rå forretningsdata til handlingsorienteret indsigt, der understøtter FE's operative ledelse og styrker beslutningsgrundlaget for beslutninger, der kan være afgørende for Danmarks sikkerhed?Dine opgav",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Dataanalytiker - skab indsigt i passagerdata og indtægter i DSB",
-        "company": "DSB",
-        "location": "Taastrup",
-        "url": "https://www.jobindex.dk/vis-job/h1720937",
-        "posted": "2026-12-01",
-        "snippet": "Gør komplekse passagerdata til forståelige indsigter, der dokumenterer DSB’s rejsetal og indtægter.Det bedste ved jobbet er, at der er mange spændende dataopgaver og muligheder for at benytte forskellige metoder og løsninger. Vi h",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
       }
     ],
     "business analyst": [
@@ -125,6 +81,17 @@
         "url": "https://www.jobindex.dk/vis-job/h1725508",
         "posted": "2026-12-16",
         "snippet": "Brug din erfaring fra kommunal debitoradministration til at forme ØS Indsigt og skabe løsninger, der gør en mærkbar forskel i kommunernes hverdag.Du bliver en del af et team af dygtige og engagerede kolleger, som rådgiver kommuner",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Business Analyst til FinOps-teamet i Cloud Platforms and FinOps",
+        "company": "Energinet",
+        "location": "Fredericia",
+        "url": "https://www.jobindex.dk/vis-job/h1722256",
+        "posted": "2026-12-04",
+        "snippet": "Som Business Analyst i Energinets FinOps-team i Cloud Platforms and FinOps arbejder du tæt på både data, økonomi og udvikling, og du følger analyser fra behov til handling.Du bliver teamets anden Business Analyst i Fredericia og o",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
@@ -163,6 +130,17 @@
         "job_type": "full-time"
       },
       {
+        "title": "Business Analyst for Risk and Compliance GenAI Cluster",
+        "company": "Danske Bank",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14160350",
+        "posted": "2026-12-17",
+        "snippet": "",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "Business Analyst - Master Data & Product Content",
         "company": "Salling Group",
         "location": "Denmark",
@@ -192,17 +170,6 @@
         "posted": "2026-12-15",
         "snippet": "Er du analytisk stærk, og kan du omsætte komplekse kundebehov til effektive løsninger?",
         "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Business Analyst (FAP-BC-PM-2026-183-GRAP)",
-        "company": "",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14154136",
-        "posted": "2026-12-15",
-        "snippet": "",
-        "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
       },
@@ -323,6 +290,17 @@
         "job_type": "full-time"
       },
       {
+        "title": "Senior Data Scientist",
+        "company": "Flatpay ApS",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14159501",
+        "posted": "2026-12-17",
+        "snippet": "Every day, our retention teams call thousands of merchants across all Flatpays 8 markets.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "Data Scientist / Software Engineer Wanted for Development of Webshop and Internal Systems at Schmiedmann, Specialist in BMW &...",
         "company": "Schmiedmann A/S",
         "location": "Odense",
@@ -340,17 +318,6 @@
         "url": "https://www.jobindex.dk/vis-job/r14148648",
         "posted": "2026-12-11",
         "snippet": "We are seeking a highly motivated and versatile senior bioinformatician/data scientists to join our research environment at...",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Student Data Scientist at Center for Humanities Computing",
-        "company": "Aarhus Universitet",
-        "location": "Aarhus",
-        "url": "https://www.jobindex.dk/vis-job/r14147546",
-        "posted": "2026-12-10",
-        "snippet": "Center for Humanities Computing (CHC) has openings for student data scientists to work on and support ongoing research projects.",
         "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
@@ -418,6 +385,17 @@
         "posted": "2026-12-04",
         "snippet": "Du vil arbejde med konkrete muligheder på tværs af Semler Gruppen, herunder automatisering af processer, bedre beslutningsstøtte og nye kunde- og medarbejderoplevelser. Vi søger én, der drives af at levere forretningsværdi og -løs",
         "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Founding AI Engineer (Full-Stack)",
+        "company": "",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14159506",
+        "posted": "2026-12-17",
+        "snippet": "Build the AI that turns pharma field meetings into data people can trust, and prove it is right.",
+        "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
       }
