@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:56:32Z",
+  "updated": "2026-12-18T22:49:18Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -14,6 +14,17 @@
         "posted": "2026-12-14",
         "snippet": "Vil du analysere priser fra vores tidligere byggeprojekter og skabe et solidt datagrundlag for nye tilbud og projekter?Du får ansvar for at bearbejde, indsamle, strukturere, kvalitetssikre og vedligeholde afdelingens data og erfar",
         "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Senior Data Analyst Consultant, Permanent contract",
+        "company": "Devoteam A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14164166",
+        "posted": "2026-12-18",
+        "snippet": "Join our multidisciplinary team of Data specialists, Product Designers, Business consultants, Security experts, Cloud Engineers, Developers...",
+        "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
       },
@@ -297,9 +308,64 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
+      },
+      {
+        "title": "NGI søger en Business Intelligence Specialist til vores Finance-team",
+        "company": "NGI A/S",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/h1723100",
+        "posted": "2026-12-08",
+        "snippet": "Vil du arbejde med data, analyse og forretningsforståelse i et miljø præget af vækst og udvikling? Så er det måske dig, vi søger.Du får ansvar for at udvikle, automatisere og optimere vores BI arkitektur i Azure og Power BI. Du le",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
       }
     ],
     "data scientist": [
+      {
+        "title": "Data Scientist til udvikling af datadrevne løsninger",
+        "company": "LB Forsikring",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1725128",
+        "posted": "2026-12-15",
+        "snippet": "Hvad sker der med lønsomheden i en forsikringsportefølje, hvis der kommer flere skader end forventet?Hos os får du lov til både at undersøge den slags spørgsmål i data og bygge værktøjer, så kollegerne selv kan udforske svarene. S",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Scientist til innovation i dansk landbrug",
+        "company": "SEGES Innovation",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/r14162097",
+        "posted": "2026-12-18",
+        "snippet": "Vil du bruge computer vision og machine learning til at skabe ny viden og nye løsninger, der bidrager til fremtidens bæredygtige fødevarer?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Senior Data Scientist",
+        "company": "Flatpay ApS",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14159501",
+        "posted": "2026-12-17",
+        "snippet": "Every day, our retention teams call thousands of merchants across all Flatpays 8 markets.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Senior Data Scientist for Credit Portfolio Stress Testing (GenAI Experience)",
+        "company": "Danske Bank",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14147407",
+        "posted": "2026-12-10",
+        "snippet": "Join our collaborative team at Danske Bank, where we estimate loan losses under stress scenarios.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
       {
         "title": "Scale AI as a Senior AI Engineer at Norlys",
         "company": "Norlys",
