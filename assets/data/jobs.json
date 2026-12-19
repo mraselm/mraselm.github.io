@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:13:31Z",
+  "updated": "2026-12-19T18:28:34Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -226,7 +226,7 @@
         "snippet": "Are you curious about how AI can solve real business problems, and skilled at turning complex needs into clear, workable solutions?",
         "lang": "en",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Senior Business Analyst / Projektleder til AI & Data Innovation i Danica",
@@ -237,7 +237,7 @@
         "snippet": "Vil du være med til at omsætte AI og data til løsninger, der gør en reel forskel for kunder, medarbejdere og forretningen i Danica?",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Forretningsanalytikere til krydsfeltet mellem forretning, it og lovgivning",
@@ -248,7 +248,7 @@
         "snippet": "Har du lyst til at arbejde med et af politiets ældre og vigtigste it-systemer og bidrage til at sætte retningen for dets modernisering?Politiet er afhængig af en solid it-understøttelse for at kunne løse sine kerneopgaver. Derfor",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Datadreven forretningsanalytiker med fokus på driftsudvikling",
@@ -259,7 +259,7 @@
         "snippet": "Har du det bedst, når data bliver til bedre beslutninger og smartere drift?",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       }
     ],
     "business intelligence": [
