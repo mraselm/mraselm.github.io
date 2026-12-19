@@ -1,66 +1,11 @@
 {
-  "updated": "2026-12-18T22:49:18Z",
+  "updated": "2026-12-19T02:13:58Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
   ],
   "categories": {
     "data analyst": [
-      {
-        "title": "Cost & Dataspecialist (Data Analyst) – Tilbud, Design & Økonomi",
-        "company": "NCC Danmark",
-        "location": "Søborg",
-        "url": "https://www.jobindex.dk/vis-job/h1724621",
-        "posted": "2026-12-14",
-        "snippet": "Vil du analysere priser fra vores tidligere byggeprojekter og skabe et solidt datagrundlag for nye tilbud og projekter?Du får ansvar for at bearbejde, indsamle, strukturere, kvalitetssikre og vedligeholde afdelingens data og erfar",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Senior Data Analyst Consultant, Permanent contract",
-        "company": "Devoteam A/S",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14164166",
-        "posted": "2026-12-18",
-        "snippet": "Join our multidisciplinary team of Data specialists, Product Designers, Business consultants, Security experts, Cloud Engineers, Developers...",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Data Analyst (FCP)",
-        "company": "Lunar A/S",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14156610",
-        "posted": "2026-12-16",
-        "snippet": "Banking hasn't changed much in decades.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Student Worker Data Analyst, AID",
-        "company": "GN Group",
-        "location": "Ballerup",
-        "url": "https://www.jobindex.dk/vis-job/r14146740",
-        "posted": "2026-12-10",
-        "snippet": "We are looking for a curious and motivated Student Assistant to join our BI, Reporting & Analytics team.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Senior Data Analyst",
-        "company": "GN Group",
-        "location": "Ballerup",
-        "url": "https://www.jobindex.dk/vis-job/r14144391",
-        "posted": "2026-12-09",
-        "snippet": "Are you a data engineer who enjoys building reliable data pipelines and helping teams make better use of their data?",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
       {
         "title": "Advanced Data Analyst til Analytics i TV 2",
         "company": "TV 2 Danmark A/S",
@@ -81,7 +26,7 @@
         "snippet": "Vi søger to dataanalytikere (DA’er) til den Finansielle Datamart (FDM) i Finance Technology med arbejdssted i Nordhavn, København.Hvis du kan kombinere dataanalyse og datamodellering med indsigt i forretningens økonomiprocesser, f",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Dataanalytikere med stærke Python-kompetencer til Team Risikoanalyser",
@@ -92,7 +37,7 @@
         "snippet": "Er du drevet af at omsætte komplekse datasæt til præcise risikovurderinger? Vil du være med til at sikre den grønne omstilling gennem avancerede statistiske modeller? Vi søger 2-3 analytisk stærke profiler, som kan bringe avancere",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Dataanalytiker til Red Barnets nationale arbejde",
@@ -103,7 +48,7 @@
         "snippet": "Vi søger lige nu en dataanalytiker med viden om digitale platforme og værktøjer, der kan styrke vores arbejde på det digitale område.Du skal blandt andet arbejde med at monitorere og dokumentere ulovligt og krænkende indhold onlin",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "BI-/dataanalytikere til at omsætte data til handlingsorienteret indsigt",
@@ -114,7 +59,7 @@
         "snippet": "Vil du være med til at omsætte rå forretningsdata til handlingsorienteret indsigt, der understøtter FE's operative ledelse og styrker beslutningsgrundlaget for beslutninger, der kan være afgørende for Danmarks sikkerhed?Dine opgav",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Dataanalytiker - skab indsigt i passagerdata og indtægter i DSB",
@@ -125,7 +70,7 @@
         "snippet": "Gør komplekse passagerdata til forståelige indsigter, der dokumenterer DSB’s rejsetal og indtægter.Det bedste ved jobbet er, at der er mange spændende dataopgaver og muligheder for at benytte forskellige metoder og løsninger. Vi h",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       }
     ],
     "business analyst": [
@@ -174,17 +119,6 @@
         "job_type": "full-time"
       },
       {
-        "title": "Business Analyst med stærk AI-profil til 12-måneders barselsvikariat",
-        "company": "Dansk Retursystem A/S",
-        "location": "Taastrup",
-        "url": "https://www.jobindex.dk/vis-job/h1717135",
-        "posted": "2026-11-17",
-        "snippet": "Vil du omsætte AI og data til indsigt og løsninger, der gør en reel forskel for forretningen? Og har du samtidig erfaring med at bruge AI til at skabe smartere analyser, effektivisere arbejdsgange og gøre data mere tilgængeligt i",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
         "title": "Business Analyst for Risk and Compliance GenAI Cluster",
         "company": "Danske Bank",
         "location": "Denmark",
@@ -218,23 +152,12 @@
         "job_type": "full-time"
       },
       {
-        "title": "Senior Business Analyst - AI solutions (FinCrime prevention)",
-        "company": "Danske Bank",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14143336",
-        "posted": "2026-12-08",
-        "snippet": "Are you curious about how AI can solve real business problems, and skilled at turning complex needs into clear, workable solutions?",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Senior Business Analyst / Projektleder til AI & Data Innovation i Danica",
-        "company": "Danske Bank",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14136255",
-        "posted": "2026-12-04",
-        "snippet": "Vil du være med til at omsætte AI og data til løsninger, der gør en reel forskel for kunder, medarbejdere og forretningen i Danica?",
+        "title": "Business Analyst til Operations & Client Solutions i Fund Management",
+        "company": "Forca A/S",
+        "location": "Hellerup",
+        "url": "https://www.jobindex.dk/vis-job/r14155077",
+        "posted": "2026-12-15",
+        "snippet": "Er du analytisk stærk, og kan du omsætte komplekse kundebehov til effektive løsninger?",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
@@ -260,6 +183,28 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
+      },
+      {
+        "title": "Senior Business Analyst - AI solutions (FinCrime prevention)",
+        "company": "Danske Bank",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14143336",
+        "posted": "2026-12-08",
+        "snippet": "Are you curious about how AI can solve real business problems, and skilled at turning complex needs into clear, workable solutions?",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "part-time"
+      },
+      {
+        "title": "Senior Business Analyst / Projektleder til AI & Data Innovation i Danica",
+        "company": "Danske Bank",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14136255",
+        "posted": "2026-12-04",
+        "snippet": "Vil du være med til at omsætte AI og data til løsninger, der gør en reel forskel for kunder, medarbejdere og forretningen i Danica?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "part-time"
       }
     ],
     "business intelligence": [
@@ -351,6 +296,28 @@
         "url": "https://www.jobindex.dk/vis-job/r14159501",
         "posted": "2026-12-17",
         "snippet": "Every day, our retention teams call thousands of merchants across all Flatpays 8 markets.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Senior Data Scientist",
+        "company": "",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14156605",
+        "posted": "2026-12-16",
+        "snippet": "At GoWish, we’re building the world’s leading wish-list and social shopping platform - a place where you can make a real impact and have fun doing it.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Scientist / Software Engineer Wanted for Development of Webshop and Internal Systems at Schmiedmann, Specialist in BMW &...",
+        "company": "Schmiedmann A/S",
+        "location": "Odense",
+        "url": "https://www.jobindex.dk/vis-job/r14153010",
+        "posted": "2026-12-15",
+        "snippet": "Schmiedmann Odense A/S is seeking a Data Scientist / Software Engineer to develop our webshop and internal systems.",
         "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
