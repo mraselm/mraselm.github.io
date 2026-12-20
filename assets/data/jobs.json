@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:24:42Z",
+  "updated": "2026-12-20T22:25:29Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -130,116 +130,6 @@
     ],
     "business analyst": [
       {
-        "title": "Erfarne Business Analysts til sikring af drift og videreudvikling af inddrivelsessystemer",
-        "company": "Udviklings- og Forenklingsstyrelsen",
-        "location": "Frederiksberg",
-        "url": "https://www.jobindex.dk/vis-job/h1727017",
-        "posted": "2026-12-18",
-        "snippet": "Er du analytisk anlagt og skarp i at afdække og kravstille komplekse forretningsbehov?Kan du navigere i spændingsfeltet mellem forretning og IT?Og kan du forestille dig en hverdag, hvor du kan arbejde med både udvikling og drift o",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Finance Business Analyst",
-        "company": "Royal Unibrew A/S",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/h1725998",
-        "posted": "2026-12-17",
-        "snippet": "Vil du tæt på den kommercielle forretning og bruge tal og analyser til mere end bare rapportering?Du får en rolle med en god kombination af klassisk Finance, analyse og reel kontakt med forretningen. Hovedparten af dit fokus blive",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Debitorkonsulent, Business Analyst – ØS Indsigt",
-        "company": "EG A/S",
-        "location": "Aarhus",
-        "url": "https://www.jobindex.dk/vis-job/h1725508",
-        "posted": "2026-12-16",
-        "snippet": "Brug din erfaring fra kommunal debitoradministration til at forme ØS Indsigt og skabe løsninger, der gør en mærkbar forskel i kommunernes hverdag.Du bliver en del af et team af dygtige og engagerede kolleger, som rådgiver kommuner",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "AI Business Analyst",
-        "company": "PensionDanmark",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1720485",
-        "posted": "2026-11-30",
-        "snippet": "Vil du omsætte forretningens behov til AI-løsninger, der skaber værdi og bliver brugt?Vi har allerede AI-løsninger i produktion og vil nu bringe teknologien ud i flere dele af PensionDanmark. Du følger initiativerne hele vejen, dr",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Business Analyst for Risk and Compliance GenAI Cluster",
-        "company": "Danske Bank",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14160350",
-        "posted": "2026-12-17",
-        "snippet": "",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Business Analyst - Master Data & Product Content",
-        "company": "Salling Group",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14157882",
-        "posted": "2026-12-17",
-        "snippet": "Vil du være med til at forme fremtidens Master Data-platform i Salling Group?",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "HR / IT Business Analyst",
-        "company": "Novo",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14157708",
-        "posted": "2026-12-16",
-        "snippet": "Use your ServiceNow expertise to improve how employees and service centres use askHR, Novo’s global HR portal.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Business Analyst til Operations & Client Solutions i Fund Management",
-        "company": "Forca A/S",
-        "location": "Hellerup",
-        "url": "https://www.jobindex.dk/vis-job/r14155077",
-        "posted": "2026-12-15",
-        "snippet": "Er du analytisk stærk, og kan du omsætte komplekse kundebehov til effektive løsninger?",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Senior Business Analyst - AI solutions (FinCrime prevention)",
-        "company": "Danske Bank",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14143336",
-        "posted": "2026-12-08",
-        "snippet": "Are you curious about how AI can solve real business problems, and skilled at turning complex needs into clear, workable solutions?",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Senior Business Analyst / Projektleder til AI & Data Innovation i Danica",
-        "company": "Danske Bank",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14136255",
-        "posted": "2026-12-04",
-        "snippet": "Vil du være med til at omsætte AI og data til løsninger, der gør en reel forskel for kunder, medarbejdere og forretningen i Danica?",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
         "title": "Forretningsanalytikere til krydsfeltet mellem forretning, it og lovgivning",
         "company": "Politi",
         "location": "Glostrup",
@@ -260,6 +150,17 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
+      },
+      {
+        "title": "Senior Business Analyst - AI solutions (FinCrime prevention)",
+        "company": "Danske Bank",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14143336",
+        "posted": "2026-12-08",
+        "snippet": "Are you curious about how AI can solve real business problems, and skilled at turning complex needs into clear, workable solutions?",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "part-time"
       }
     ],
     "business intelligence": [
@@ -397,7 +298,7 @@
         "snippet": "Join Danish Crown as AI Engineer and help build the platform behind our AI ambitions across the Group. You will build enterprise AI applications and agents – and keep them secure, stable and running in production.You will develop",
         "lang": "en",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "AI Engineer: Byg AI-løsninger som understøtter Danmarks energiinfrastruktur",
@@ -408,7 +309,7 @@
         "snippet": "Vil du omsætte de nyeste muligheder inden for AI og machine learning til løsninger, der gør en reel forskel og være med til at forme, hvordan vi bruger AI i Energinet?Du får mulighed for at styrke vores engineering-kompetencer og",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Team Lead for AI Engineering",
@@ -419,7 +320,7 @@
         "snippet": "Vil du stå i spidsen for et stærkt AI Engineering-team og være med til at forme, hvordan GF Forsikring omsætter generativ AI til løsninger, der gør en reel forskel?Rollen ligger i krydsfeltet mellem mennesker, teknologi og forretn",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Robotics Vision & AI Engineer",
@@ -430,7 +331,7 @@
         "snippet": "Do you want to turn advanced computer vision and AI into reliable, scalable airport automation products?You will collaborate with colleagues across software, robotics, controls, mechanical and electrical engineering to transform p",
         "lang": "en",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Forward Deployed AI Engineer til Semler IT",
@@ -441,7 +342,7 @@
         "snippet": "Du vil arbejde med konkrete muligheder på tværs af Semler Gruppen, herunder automatisering af processer, bedre beslutningsstøtte og nye kunde- og medarbejderoplevelser. Vi søger én, der drives af at levere forretningsværdi og -løs",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Founding AI Engineer (Full-Stack)",
@@ -452,7 +353,7 @@
         "snippet": "Build the AI that turns pharma field meetings into data people can trust, and prove it is right.",
         "lang": "en",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       }
     ],
     "graduate program": []
