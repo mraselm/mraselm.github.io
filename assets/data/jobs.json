@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:21:35Z",
+  "updated": "2026-12-20T18:24:42Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -397,7 +397,7 @@
         "snippet": "Join Danish Crown as AI Engineer and help build the platform behind our AI ambitions across the Group. You will build enterprise AI applications and agents – and keep them secure, stable and running in production.You will develop",
         "lang": "en",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "AI Engineer: Byg AI-løsninger som understøtter Danmarks energiinfrastruktur",
@@ -408,7 +408,7 @@
         "snippet": "Vil du omsætte de nyeste muligheder inden for AI og machine learning til løsninger, der gør en reel forskel og være med til at forme, hvordan vi bruger AI i Energinet?Du får mulighed for at styrke vores engineering-kompetencer og",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Team Lead for AI Engineering",
@@ -419,7 +419,7 @@
         "snippet": "Vil du stå i spidsen for et stærkt AI Engineering-team og være med til at forme, hvordan GF Forsikring omsætter generativ AI til løsninger, der gør en reel forskel?Rollen ligger i krydsfeltet mellem mennesker, teknologi og forretn",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Robotics Vision & AI Engineer",
@@ -430,7 +430,7 @@
         "snippet": "Do you want to turn advanced computer vision and AI into reliable, scalable airport automation products?You will collaborate with colleagues across software, robotics, controls, mechanical and electrical engineering to transform p",
         "lang": "en",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Forward Deployed AI Engineer til Semler IT",
@@ -441,7 +441,7 @@
         "snippet": "Du vil arbejde med konkrete muligheder på tværs af Semler Gruppen, herunder automatisering af processer, bedre beslutningsstøtte og nye kunde- og medarbejderoplevelser. Vi søger én, der drives af at levere forretningsværdi og -løs",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Founding AI Engineer (Full-Stack)",
@@ -452,7 +452,7 @@
         "snippet": "Build the AI that turns pharma field meetings into data people can trust, and prove it is right.",
         "lang": "en",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       }
     ],
     "graduate program": []
