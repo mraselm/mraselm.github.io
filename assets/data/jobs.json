@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T16:48:38Z",
+  "updated": "2026-12-22T21:59:19Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -218,17 +218,6 @@
         "job_type": "full-time"
       },
       {
-        "title": "Senior Business Analyst - AI solutions (FinCrime prevention)",
-        "company": "Danske Bank",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14143336",
-        "posted": "2026-12-08",
-        "snippet": "Are you curious about how AI can solve real business problems, and skilled at turning complex needs into clear, workable solutions?",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
         "title": "Forretningsanalytikere til fællesstatsligt økonomisystem",
         "company": "Økonomistyrelsen",
         "location": "Copenhagen",
@@ -354,7 +343,7 @@
     ],
     "bi specialist": [
       {
-        "title": "BI Specialist",
+        "title": "BI Specialist hos ISS Danmark",
         "company": "ISS Facility Services A/S",
         "location": "Copenhagen",
         "url": "https://www.jobindex.dk/vis-job/r14157534",
@@ -422,12 +411,23 @@
         "job_type": "full-time"
       },
       {
-        "title": "Data scientist/systemadministrator",
-        "company": "Odense Universitetshospital",
+        "title": "Data scientist/systemadministrator til Klinisk Mikrobiologisk Afdeling, OUH",
+        "company": "Region Syddanmark",
         "location": "Odense",
-        "url": "https://www.jobindex.dk/vis-job/r14168817",
+        "url": "https://www.jobindex.dk/vis-job/r14169047",
         "posted": "2026-12-22",
         "snippet": "Ved Klinisk Mikrobiologisk Afdeling (KMA) på Odense Universitetshospital (OUH) er en nyoprettet stilling som data scientist/systemadministrator ledig til besættelse 01.05.2027.",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "1-2 stillinger som Data scientist til Rigsarkivet – tidsbegrænsede stillinger",
+        "company": "Rigsarkivet",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14169806",
+        "posted": "2026-12-22",
+        "snippet": "Som data scientist i Rigsarkivets enhed for Data Science bliver du en del af et team af dedikerede og kreative folk inden for data science, data management og arkivkundskab.",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
@@ -440,17 +440,6 @@
         "posted": "2026-12-21",
         "snippet": "As Lead Data Scientist, Cardiovascular and Renal Genetics, you will be a senior individual contributor and a recognised expert in the genetics of cardiovascular and renal disease.",
         "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "1-2 stillinger som Data scientist til Rigsarkivet – tidsbegrænsede stillinger",
-        "company": "Rigsarkivet",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14165906",
-        "posted": "2026-12-21",
-        "snippet": "Vil du være med til at skabe nye data, på baggrund af Rigsarkivets samlinger – data, der kan bidrage til en bedre forståelse af sundhed, sygdom og sociale dynamikker?",
-        "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
       },
