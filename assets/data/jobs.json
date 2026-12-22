@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:27:36Z",
+  "updated": "2026-12-22T08:56:53Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -331,17 +331,6 @@
       }
     ],
     "bi specialist": [
-      {
-        "title": "Senior BI Specialist med stærk forretningsforståelse til Energi Fyn",
-        "company": "Energi Fyn",
-        "location": "Odense",
-        "url": "https://www.jobindex.dk/vis-job/h1717299",
-        "posted": "2026-12-16",
-        "snippet": "Vil du udvikle beslutningsorienteret rapportering og samtidig være med til at sætte retningen for, hvordan BI anvendes på tværs af Energi Fyn?Som Senior BI Specialist får du en central rolle i at forme retningen for BI på tværs af",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
       {
         "title": "Data & BI Specialist - Business Finance",
         "company": "NDI Group A/S",
