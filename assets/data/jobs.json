@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T18:59:35Z",
+  "updated": "2026-12-22T01:27:36Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -117,17 +117,6 @@
         "job_type": "full-time"
       },
       {
-        "title": "Dataanalytiker - skab indsigt i passagerdata og indtægter i DSB",
-        "company": "DSB",
-        "location": "Taastrup",
-        "url": "https://www.jobindex.dk/vis-job/h1720937",
-        "posted": "2026-12-01",
-        "snippet": "Gør komplekse passagerdata til forståelige indsigter, der dokumenterer DSB’s rejsetal og indtægter.Det bedste ved jobbet er, at der er mange spændende dataopgaver og muligheder for at benytte forskellige metoder og løsninger. Vi h",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
         "title": "Studiejob som Junior Financial Analyst",
         "company": "Gyldendal A/S",
         "location": "Copenhagen",
@@ -229,6 +218,17 @@
         "job_type": "full-time"
       },
       {
+        "title": "Senior Business Analyst - AI solutions (FinCrime prevention)",
+        "company": "Danske Bank",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14143336",
+        "posted": "2026-12-08",
+        "snippet": "Are you curious about how AI can solve real business problems, and skilled at turning complex needs into clear, workable solutions?",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "Senior forretningsanalytiker med gennemslagskraft og fokus på koblingen mellem forretning og standardløsninger",
         "company": "Udviklings- og Forenklingsstyrelsen",
         "location": "Frederiksberg",
@@ -273,17 +273,6 @@
         "job_type": "full-time"
       },
       {
-        "title": "Datadreven forretningsanalytiker med fokus på driftsudvikling",
-        "company": "Familieretshuset",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14127674",
-        "posted": "2026-11-30",
-        "snippet": "Har du det bedst, når data bliver til bedre beslutninger og smartere drift?",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
         "title": "Studiejob som Junior Financial Analyst",
         "company": "Gyldendal A/S",
         "location": "Copenhagen",
@@ -319,23 +308,23 @@
         "job_type": "full-time"
       },
       {
-        "title": "Studentermedhjælper til data og ledelsesinformation i Nyborg Kommune",
-        "company": "Nyborg Kommune",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/h1727623",
-        "posted": "2026-12-21",
-        "snippet": "Løn: 10.592 - 12.000 kr./md. Vil du bruge dine analytiske evner i et studiejob, hvor dine analyser og rapporter hjælper kommunens ledere med at træffe beslutninger? Som studentermedhjælper hjælper du datateamet med at bearbejde, k",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "student"
-      },
-      {
         "title": "Studiejob som Junior Financial Analyst",
         "company": "Gyldendal A/S",
         "location": "Copenhagen",
         "url": "https://www.jobindex.dk/vis-job/h1727771",
         "posted": "2026-12-21",
         "snippet": "Er du analytisk stærk, nysgerrig på forretning og klar til at omsætte din økonomiske viden til praksis?Vi søger en engageret og selvstændig studerende til en fagligt udfordrende rolle i Business Finance.Her får du et studiejob, hv",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
+      },
+      {
+        "title": "Studentermedhjælper til data og ledelsesinformation i Nyborg Kommune",
+        "company": "Nyborg Kommune",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/h1727623",
+        "posted": "2026-12-21",
+        "snippet": "Løn: 10.592 - 12.000 kr./md. Vil du bruge dine analytiske evner i et studiejob, hvor dine analyser og rapporter hjælper kommunens ledere med at træffe beslutninger? Som studentermedhjælper hjælper du datateamet med at bearbejde, k",
         "lang": "da",
         "source": "jobindex",
         "job_type": "student"
