@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T21:59:19Z",
+  "updated": "2026-12-23T02:23:10Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -81,7 +81,7 @@
         "snippet": "Vi søger to dataanalytikere (DA’er) til den Finansielle Datamart (FDM) i Finance Technology med arbejdssted i Nordhavn, København.Hvis du kan kombinere dataanalyse og datamodellering med indsigt i forretningens økonomiprocesser, f",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Dataanalytikere med stærke Python-kompetencer til Team Risikoanalyser",
@@ -92,7 +92,7 @@
         "snippet": "Er du drevet af at omsætte komplekse datasæt til præcise risikovurderinger? Vil du være med til at sikre den grønne omstilling gennem avancerede statistiske modeller? Vi søger 2-3 analytisk stærke profiler, som kan bringe avancere",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Dataanalytiker til Red Barnets nationale arbejde",
@@ -103,7 +103,7 @@
         "snippet": "Vi søger lige nu en dataanalytiker med viden om digitale platforme og værktøjer, der kan styrke vores arbejde på det digitale område.Du skal blandt andet arbejde med at monitorere og dokumentere ulovligt og krænkende indhold onlin",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "BI-/dataanalytikere til at omsætte data til handlingsorienteret indsigt",
@@ -114,7 +114,7 @@
         "snippet": "Vil du være med til at omsætte rå forretningsdata til handlingsorienteret indsigt, der understøtter FE's operative ledelse og styrker beslutningsgrundlaget for beslutninger, der kan være afgørende for Danmarks sikkerhed?Dine opgav",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Studiejob som Junior Financial Analyst",
@@ -130,94 +130,6 @@
     ],
     "business analyst": [
       {
-        "title": "Business Analyst/Projektleder til it-systemet bag ejendomsvurderingerne",
-        "company": "Udviklings- og Forenklingsstyrelsen",
-        "location": "Frederiksberg",
-        "url": "https://www.jobindex.dk/vis-job/h1727914",
-        "posted": "2026-12-21",
-        "snippet": "Nu har du muligheden for at blive en del af et af Danmarks største og mest komplekse it-programmer, nemlig ejendomsvurderingsprogrammet.Vi drifter og videreudvikler it-systemet til de nye ejendomsvurderinger og vores arbejde har s",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Erfarne Business Analysts til sikring af drift og videreudvikling af inddrivelsessystemer",
-        "company": "Udviklings- og Forenklingsstyrelsen",
-        "location": "Frederiksberg",
-        "url": "https://www.jobindex.dk/vis-job/h1727017",
-        "posted": "2026-12-18",
-        "snippet": "Er du analytisk anlagt og skarp i at afdække og kravstille komplekse forretningsbehov?Kan du navigere i spændingsfeltet mellem forretning og IT?Og kan du forestille dig en hverdag, hvor du kan arbejde med både udvikling og drift o",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Finance Business Analyst",
-        "company": "Royal Unibrew A/S",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/h1725998",
-        "posted": "2026-12-17",
-        "snippet": "Vil du tæt på den kommercielle forretning og bruge tal og analyser til mere end bare rapportering?Du får en rolle med en god kombination af klassisk Finance, analyse og reel kontakt med forretningen. Hovedparten af dit fokus blive",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Debitorkonsulent, Business Analyst – ØS Indsigt",
-        "company": "EG A/S",
-        "location": "Aarhus",
-        "url": "https://www.jobindex.dk/vis-job/h1725508",
-        "posted": "2026-12-16",
-        "snippet": "Brug din erfaring fra kommunal debitoradministration til at forme ØS Indsigt og skabe løsninger, der gør en mærkbar forskel i kommunernes hverdag.Du bliver en del af et team af dygtige og engagerede kolleger, som rådgiver kommuner",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "AI Business Analyst",
-        "company": "PensionDanmark",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1720485",
-        "posted": "2026-11-30",
-        "snippet": "Vil du omsætte forretningens behov til AI-løsninger, der skaber værdi og bliver brugt?Vi har allerede AI-løsninger i produktion og vil nu bringe teknologien ud i flere dele af PensionDanmark. Du følger initiativerne hele vejen, dr",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Business Analyst for Risk and Compliance GenAI Cluster",
-        "company": "Danske Bank",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14160350",
-        "posted": "2026-12-17",
-        "snippet": "",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Business Analyst - Master Data & Product Content",
-        "company": "Salling Group",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14157882",
-        "posted": "2026-12-17",
-        "snippet": "Vil du være med til at forme fremtidens Master Data-platform i Salling Group?",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "HR / IT Business Analyst",
-        "company": "Novo",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/r14157708",
-        "posted": "2026-12-16",
-        "snippet": "Use your ServiceNow expertise to improve how employees and service centres use askHR, Novo’s global HR portal.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
         "title": "Forretningsanalytikere til fællesstatsligt økonomisystem",
         "company": "Økonomistyrelsen",
         "location": "Copenhagen",
@@ -226,7 +138,7 @@
         "snippet": "Vi søger et antal engagerede forretningsanalytikere, der kan indgå i et stærkt agilt team og bidrage til modernisering og den løbende udvikling af statens økonomisystem ved navn Navision Stat.Som forretningsanalytiker har du ansva",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Senior forretningsanalytiker med gennemslagskraft og fokus på koblingen mellem forretning og standardløsninger",
@@ -237,7 +149,7 @@
         "snippet": "Har du tung erfaring i rygsækken, og elsker du stadig at sidde med hænderne nede i selve analysearbejdet?Vil du være det faglige forbillede, som dine kolleger spejler sig i, mens du binder komplekse forretningsbehov sammen med mod",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Forretningsanalytikere til strategisk udvikling i Skattestyrelsen",
@@ -248,7 +160,7 @@
         "snippet": "Vil du være en del af en vigtig samfundsopgave, hvor du understøtter finansieringen af velfærdssamfundet?Er du en stærk analytiker, og motiveres du af at gennemføre projekter, som skal skabe gevinster på tværs af Skatteforvaltning",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Teknisk forretningsanalytiker",
@@ -259,7 +171,7 @@
         "snippet": "Bliv en del af et fantastisk fællesskab, bestående af dygtige og erfarne kolleger, i en teknologidrevet organisation med et stærkt kundefokus! Vi glæder os til at byde dig velkommen!Peter Aarø-Hansen, leder for Kerneudvikling 4Du",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Forretningsanalytikere til krydsfeltet mellem forretning, it og lovgivning",
@@ -270,7 +182,7 @@
         "snippet": "Har du lyst til at arbejde med et af politiets ældre og vigtigste it-systemer og bidrage til at sætte retningen for dets modernisering?Politiet er afhængig af en solid it-understøttelse for at kunne løse sine kerneopgaver. Derfor",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "full-time"
+        "job_type": "part-time"
       },
       {
         "title": "Studiejob som Junior Financial Analyst",
@@ -292,17 +204,6 @@
         "url": "https://www.jobindex.dk/vis-job/h1727798",
         "posted": "2026-12-21",
         "snippet": "Do you enjoy working hands-on with Power BI and understanding how people use data in their daily work?Would you like to take ownership of an established reporting environment while being part of an international Data & Analytics t",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Sr. BI Analyst (Data Engineering)",
-        "company": "LEGO System A/S",
-        "location": "Billund",
-        "url": "https://www.jobindex.dk/vis-job/r14131554",
-        "posted": "2026-12-01",
-        "snippet": "Are you passionate about transforming data into business value?",
         "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
