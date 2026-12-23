@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T02:23:10Z",
+  "updated": "2026-12-23T10:05:35Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -7,45 +7,12 @@
   "categories": {
     "data analyst": [
       {
-        "title": "Cost & Dataspecialist (Data Analyst) – Tilbud, Design & Økonomi",
-        "company": "NCC Danmark",
-        "location": "Søborg",
-        "url": "https://www.jobindex.dk/vis-job/h1724621",
-        "posted": "2026-12-14",
-        "snippet": "Vil du analysere priser fra vores tidligere byggeprojekter og skabe et solidt datagrundlag for nye tilbud og projekter?Du får ansvar for at bearbejde, indsamle, strukturere, kvalitetssikre og vedligeholde afdelingens data og erfar",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
         "title": "Senior Data Analyst Consultant, Permanent contract",
         "company": "Devoteam A/S",
         "location": "Copenhagen",
         "url": "https://www.jobindex.dk/vis-job/r14164166",
         "posted": "2026-12-18",
         "snippet": "Join our multidisciplinary team of Data specialists, Product Designers, Business consultants, Security experts, Cloud Engineers, Developers...",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Data Analyst (FCP)",
-        "company": "Lunar A/S",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14156610",
-        "posted": "2026-12-16",
-        "snippet": "Banking hasn't changed much in decades.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Student Worker Data Analyst, AID",
-        "company": "GN Group",
-        "location": "Ballerup",
-        "url": "https://www.jobindex.dk/vis-job/r14146740",
-        "posted": "2026-12-10",
-        "snippet": "We are looking for a curious and motivated Student Assistant to join our BI, Reporting & Analytics team.",
         "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
@@ -81,7 +48,7 @@
         "snippet": "Vi søger to dataanalytikere (DA’er) til den Finansielle Datamart (FDM) i Finance Technology med arbejdssted i Nordhavn, København.Hvis du kan kombinere dataanalyse og datamodellering med indsigt i forretningens økonomiprocesser, f",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Dataanalytikere med stærke Python-kompetencer til Team Risikoanalyser",
@@ -92,7 +59,7 @@
         "snippet": "Er du drevet af at omsætte komplekse datasæt til præcise risikovurderinger? Vil du være med til at sikre den grønne omstilling gennem avancerede statistiske modeller? Vi søger 2-3 analytisk stærke profiler, som kan bringe avancere",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Dataanalytiker til Red Barnets nationale arbejde",
@@ -103,7 +70,7 @@
         "snippet": "Vi søger lige nu en dataanalytiker med viden om digitale platforme og værktøjer, der kan styrke vores arbejde på det digitale område.Du skal blandt andet arbejde med at monitorere og dokumentere ulovligt og krænkende indhold onlin",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "BI-/dataanalytikere til at omsætte data til handlingsorienteret indsigt",
@@ -114,21 +81,131 @@
         "snippet": "Vil du være med til at omsætte rå forretningsdata til handlingsorienteret indsigt, der understøtter FE's operative ledelse og styrker beslutningsgrundlaget for beslutninger, der kan være afgørende for Danmarks sikkerhed?Dine opgav",
         "lang": "da",
         "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Cost & Dataspecialist (Data Analyst) – Tilbud, Design & Økonomi",
+        "company": "NCC Danmark",
+        "location": "Søborg",
+        "url": "https://www.jobindex.dk/vis-job/h1724621",
+        "posted": "2026-12-14",
+        "snippet": "Vil du analysere priser fra vores tidligere byggeprojekter og skabe et solidt datagrundlag for nye tilbud og projekter?Du får ansvar for at bearbejde, indsamle, strukturere, kvalitetssikre og vedligeholde afdelingens data og erfar",
+        "lang": "da",
+        "source": "jobindex",
         "job_type": "part-time"
       },
       {
-        "title": "Studiejob som Junior Financial Analyst",
-        "company": "Gyldendal A/S",
+        "title": "Data Analyst (FCP)",
+        "company": "Lunar A/S",
         "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1727771",
-        "posted": "2026-12-21",
-        "snippet": "Er du analytisk stærk, nysgerrig på forretning og klar til at omsætte din økonomiske viden til praksis?Vi søger en engageret og selvstændig studerende til en fagligt udfordrende rolle i Business Finance.Her får du et studiejob, hv",
-        "lang": "da",
+        "url": "https://www.jobindex.dk/vis-job/r14156610",
+        "posted": "2026-12-16",
+        "snippet": "Banking hasn't changed much in decades.",
+        "lang": "en",
         "source": "jobindex",
-        "job_type": "student"
+        "job_type": "part-time"
+      },
+      {
+        "title": "Student Worker Data Analyst, AID",
+        "company": "GN Group",
+        "location": "Ballerup",
+        "url": "https://www.jobindex.dk/vis-job/r14146740",
+        "posted": "2026-12-10",
+        "snippet": "We are looking for a curious and motivated Student Assistant to join our BI, Reporting & Analytics team.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "part-time"
       }
     ],
     "business analyst": [
+      {
+        "title": "Business Analyst/Projektleder til it-systemet bag ejendomsvurderingerne",
+        "company": "Udviklings- og Forenklingsstyrelsen",
+        "location": "Frederiksberg",
+        "url": "https://www.jobindex.dk/vis-job/h1727914",
+        "posted": "2026-12-21",
+        "snippet": "Nu har du muligheden for at blive en del af et af Danmarks største og mest komplekse it-programmer, nemlig ejendomsvurderingsprogrammet.Vi drifter og videreudvikler it-systemet til de nye ejendomsvurderinger og vores arbejde har s",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Erfarne Business Analysts til sikring af drift og videreudvikling af inddrivelsessystemer",
+        "company": "Udviklings- og Forenklingsstyrelsen",
+        "location": "Frederiksberg",
+        "url": "https://www.jobindex.dk/vis-job/h1727017",
+        "posted": "2026-12-18",
+        "snippet": "Er du analytisk anlagt og skarp i at afdække og kravstille komplekse forretningsbehov?Kan du navigere i spændingsfeltet mellem forretning og IT?Og kan du forestille dig en hverdag, hvor du kan arbejde med både udvikling og drift o",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Finance Business Analyst",
+        "company": "Royal Unibrew A/S",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/h1725998",
+        "posted": "2026-12-17",
+        "snippet": "Vil du tæt på den kommercielle forretning og bruge tal og analyser til mere end bare rapportering?Du får en rolle med en god kombination af klassisk Finance, analyse og reel kontakt med forretningen. Hovedparten af dit fokus blive",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Debitorkonsulent, Business Analyst – ØS Indsigt",
+        "company": "EG A/S",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/h1725508",
+        "posted": "2026-12-16",
+        "snippet": "Brug din erfaring fra kommunal debitoradministration til at forme ØS Indsigt og skabe løsninger, der gør en mærkbar forskel i kommunernes hverdag.Du bliver en del af et team af dygtige og engagerede kolleger, som rådgiver kommuner",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "AI Business Analyst",
+        "company": "PensionDanmark",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1720485",
+        "posted": "2026-11-30",
+        "snippet": "Vil du omsætte forretningens behov til AI-løsninger, der skaber værdi og bliver brugt?Vi har allerede AI-løsninger i produktion og vil nu bringe teknologien ud i flere dele af PensionDanmark. Du følger initiativerne hele vejen, dr",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Business Analyst for Risk and Compliance GenAI Cluster",
+        "company": "Danske Bank",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14160350",
+        "posted": "2026-12-17",
+        "snippet": "",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Business Analyst - Master Data & Product Content",
+        "company": "Salling Group",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14157882",
+        "posted": "2026-12-17",
+        "snippet": "Vil du være med til at forme fremtidens Master Data-platform i Salling Group?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "HR / IT Business Analyst",
+        "company": "Novo",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14157708",
+        "posted": "2026-12-16",
+        "snippet": "Use your ServiceNow expertise to improve how employees and service centres use askHR, Novo’s global HR portal.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
       {
         "title": "Forretningsanalytikere til fællesstatsligt økonomisystem",
         "company": "Økonomistyrelsen",
@@ -138,7 +215,7 @@
         "snippet": "Vi søger et antal engagerede forretningsanalytikere, der kan indgå i et stærkt agilt team og bidrage til modernisering og den løbende udvikling af statens økonomisystem ved navn Navision Stat.Som forretningsanalytiker har du ansva",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Senior forretningsanalytiker med gennemslagskraft og fokus på koblingen mellem forretning og standardløsninger",
@@ -149,7 +226,7 @@
         "snippet": "Har du tung erfaring i rygsækken, og elsker du stadig at sidde med hænderne nede i selve analysearbejdet?Vil du være det faglige forbillede, som dine kolleger spejler sig i, mens du binder komplekse forretningsbehov sammen med mod",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Forretningsanalytikere til strategisk udvikling i Skattestyrelsen",
@@ -160,7 +237,7 @@
         "snippet": "Vil du være en del af en vigtig samfundsopgave, hvor du understøtter finansieringen af velfærdssamfundet?Er du en stærk analytiker, og motiveres du af at gennemføre projekter, som skal skabe gevinster på tværs af Skatteforvaltning",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Teknisk forretningsanalytiker",
@@ -171,7 +248,7 @@
         "snippet": "Bliv en del af et fantastisk fællesskab, bestående af dygtige og erfarne kolleger, i en teknologidrevet organisation med et stærkt kundefokus! Vi glæder os til at byde dig velkommen!Peter Aarø-Hansen, leder for Kerneudvikling 4Du",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Forretningsanalytikere til krydsfeltet mellem forretning, it og lovgivning",
@@ -182,7 +259,7 @@
         "snippet": "Har du lyst til at arbejde med et af politiets ældre og vigtigste it-systemer og bidrage til at sætte retningen for dets modernisering?Politiet er afhængig af en solid it-understøttelse for at kunne løse sine kerneopgaver. Derfor",
         "lang": "da",
         "source": "jobindex",
-        "job_type": "part-time"
+        "job_type": "full-time"
       },
       {
         "title": "Studiejob som Junior Financial Analyst",
@@ -198,6 +275,17 @@
     ],
     "business intelligence": [
       {
+        "title": "Datawarehouse-specialist til Business Intelligence-teamet i DR",
+        "company": "DR",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1729008",
+        "posted": "2026-12-23",
+        "snippet": "Vil du bygge det datagrundlag, som DR's kolleger bruger, når de skal træffe beslutninger?Du får en central rolle i at udvikle, vedligeholde og forbedre de dataløsninger, der understøtter DR's interne administrative systemer og for",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "Business Intelligence Developer (Power BI)",
         "company": "DOVISTA A/S",
         "location": "Horsens",
@@ -209,34 +297,23 @@
         "job_type": "full-time"
       },
       {
+        "title": "Studentermedarbejder til BIOFOS besøgstjeneste KloakLab",
+        "company": "BIOFOS",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1728920",
+        "posted": "2026-12-23",
+        "snippet": "Vi søger nye studentermedhjælpere, der skal videreformidle processerne omkring spildevandsrensning til skoleelever og andre interesserede i hovedstadsområdet.Dine arbejdsopgaver vil bl.a. være:At tage imod de besøgende og gennemgå",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
+      },
+      {
         "title": "Vi mangler studentermedhjælpere til Det Kgl. Bibliotek – Arts Aarhus og Aarhus BSS (tidsbegrænset)",
         "company": "Det Kgl. Bibliotek",
         "location": "Vejle",
         "url": "https://www.jobindex.dk/vis-job/h1728516",
         "posted": "2026-12-22",
         "snippet": "",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "student"
-      },
-      {
-        "title": "Studiejob som Junior Financial Analyst",
-        "company": "Gyldendal A/S",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1727771",
-        "posted": "2026-12-21",
-        "snippet": "Er du analytisk stærk, nysgerrig på forretning og klar til at omsætte din økonomiske viden til praksis?Vi søger en engageret og selvstændig studerende til en fagligt udfordrende rolle i Business Finance.Her får du et studiejob, hv",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "student"
-      },
-      {
-        "title": "Studentermedhjælper til data og ledelsesinformation i Nyborg Kommune",
-        "company": "Nyborg Kommune",
-        "location": "Denmark",
-        "url": "https://www.jobindex.dk/vis-job/h1727623",
-        "posted": "2026-12-21",
-        "snippet": "Løn: 10.592 - 12.000 kr./md. Vil du bruge dine analytiske evner i et studiejob, hvor dine analyser og rapporter hjælper kommunens ledere med at træffe beslutninger? Som studentermedhjælper hjælper du datateamet med at bearbejde, k",
         "lang": "da",
         "source": "jobindex",
         "job_type": "student"
@@ -266,6 +343,17 @@
         "job_type": "full-time"
       },
       {
+        "title": "Studentermedarbejder til BIOFOS besøgstjeneste KloakLab",
+        "company": "BIOFOS",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1728920",
+        "posted": "2026-12-23",
+        "snippet": "Vi søger nye studentermedhjælpere, der skal videreformidle processerne omkring spildevandsrensning til skoleelever og andre interesserede i hovedstadsområdet.Dine arbejdsopgaver vil bl.a. være:At tage imod de besøgende og gennemgå",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
+      },
+      {
         "title": "Vi mangler studentermedhjælpere til Det Kgl. Bibliotek – Arts Aarhus og Aarhus BSS (tidsbegrænset)",
         "company": "Det Kgl. Bibliotek",
         "location": "Vejle",
@@ -285,6 +373,17 @@
         "url": "https://www.jobindex.dk/vis-job/h1728160",
         "posted": "2026-12-21",
         "snippet": "Hos UFST Vurdering bliver du en del af arbejdet med ejendomsvurderingssystemet E&G, som understøtter Skatteforvaltningens ejendomsvurderinger, en samfundsvigtig opgave, hvor pålidelige systemer og solide data bidrager til retvisen",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Scientist  - Claims Analytics",
+        "company": "Gjensidige",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1727697",
+        "posted": "2026-12-21",
+        "snippet": "Brænder du for analyse og data? Vil du bidrage til at gøre Gjensidige endnu mere indsigtsdrevet?Du vil bidrage til at opnå koncernens ambitiøse mål for at reducere erstatningsomkostninger, bæredygtige og effektive skadeprocesser s",
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
