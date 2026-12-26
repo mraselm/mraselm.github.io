@@ -33,436 +33,9 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <link rel="icon" type="image/png" href="/images/rmlogo.jpg" />
     <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/story.css" />
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <noscript><link rel="stylesheet" href="/assets/css/noscript.css" /></noscript>
-    <style>
-      .story-container {
-        max-width: 900px;
-        margin: 0 auto;
-        padding: 2rem 1.5rem 4rem;
-      }
-      .story-header {
-        text-align: center;
-        margin-bottom: 3rem;
-      }
-      .story-header .eyebrow {
-        color: var(--accent);
-        font-weight: 600;
-        text-transform: uppercase;
-        letter-spacing: 0.1em;
-        font-size: 0.85rem;
-        margin-bottom: 1rem;
-      }
-      .story-header h1 {
-        font-size: clamp(1.8rem, 5vw, 2.8rem);
-        line-height: 1.2;
-        margin-bottom: 1rem;
-      }
-      .story-meta {
-        display: flex;
-        gap: 1.5rem;
-        justify-content: center;
-        flex-wrap: wrap;
-        color: var(--muted);
-        font-size: 0.9rem;
-        margin-bottom: 2rem;
-      }
-      .story-meta span {
-        display: flex;
-        align-items: center;
-        gap: 0.4rem;
-      }
-      .story-body h2 {
-        font-size: 1.5rem;
-        margin: 2.5rem 0 1rem;
-        color: var(--ink);
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-      }
-      .story-body h3 {
-        font-size: 1.2rem;
-        margin: 2rem 0 0.75rem;
-        color: var(--ink);
-      }
-      .story-body p {
-        font-size: 1.1rem;
-        line-height: 1.8;
-        color: var(--muted);
-        margin-bottom: 1.25rem;
-      }
-      .story-body ul, .story-body ol {
-        margin: 1rem 0 1.5rem 1.5rem;
-        color: var(--muted);
-      }
-      .story-body li {
-        margin-bottom: 0.5rem;
-        line-height: 1.7;
-      }
-      .highlight-box {
-        background: linear-gradient(135deg, rgba(14, 165, 233, 0.1), rgba(56, 189, 248, 0.08));
-        border-left: 4px solid var(--accent);
-        padding: 1.25rem 1.5rem;
-        border-radius: 0 12px 12px 0;
-        margin: 2rem 0;
-      }
-      .highlight-box p {
-        margin: 0;
-        font-size: 1rem;
-      }
-      .warning-box {
-        background: linear-gradient(135deg, rgba(239, 68, 68, 0.1), rgba(248, 113, 113, 0.08));
-        border-left: 4px solid #ef4444;
-        padding: 1.25rem 1.5rem;
-        border-radius: 0 12px 12px 0;
-        margin: 2rem 0;
-      }
-      .warning-box p {
-        margin: 0;
-        font-size: 1rem;
-      }
-      .success-box {
-        background: linear-gradient(135deg, rgba(34, 197, 94, 0.1), rgba(74, 222, 128, 0.08));
-        border-left: 4px solid #22c55e;
-        padding: 1.25rem 1.5rem;
-        border-radius: 0 12px 12px 0;
-        margin: 2rem 0;
-      }
-      .success-box p {
-        margin: 0;
-        font-size: 1rem;
-      }
-      .story-cta {
-        display: flex;
-        gap: 1rem;
-        flex-wrap: wrap;
-        margin-top: 3rem;
-        padding-top: 2rem;
-        border-top: 1px solid var(--border);
-      }
-      .back-link {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.5rem;
-        color: var(--muted);
-        text-decoration: none;
-        font-size: 0.95rem;
-        margin-bottom: 2rem;
-        transition: color 0.2s;
-      }
-      .back-link:hover {
-        color: var(--accent);
-      }
-      .quote-block {
-        font-size: 1.3rem;
-        font-style: italic;
-        text-align: center;
-        color: var(--ink);
-        padding: 2rem;
-        margin: 2.5rem 0;
-        border-top: 1px solid var(--border);
-        border-bottom: 1px solid var(--border);
-      }
-      
-      /* Key Metrics Cards */
-      .metrics-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-        gap: 1.25rem;
-        margin: 2rem 0;
-      }
-      .metric-card {
-        background: var(--card-bg);
-        border: 1px solid var(--border);
-        border-radius: 16px;
-        padding: 1.5rem;
-        text-align: center;
-      }
-      .metric-card.positive {
-        border-color: #22c55e;
-        background: linear-gradient(135deg, rgba(34, 197, 94, 0.05), transparent);
-      }
-      .metric-card.negative {
-        border-color: #ef4444;
-        background: linear-gradient(135deg, rgba(239, 68, 68, 0.05), transparent);
-      }
-      .metric-card .metric-icon {
-        font-size: 1.5rem;
-        margin-bottom: 0.5rem;
-      }
-      .metric-card .metric-value {
-        font-size: 2rem;
-        font-weight: 700;
-        color: var(--ink);
-        line-height: 1.2;
-      }
-      .metric-card .metric-label {
-        font-size: 0.85rem;
-        color: var(--muted);
-        margin-top: 0.25rem;
-      }
-      .metric-card .metric-compare {
-        font-size: 0.8rem;
-        margin-top: 0.5rem;
-        padding: 0.25rem 0.6rem;
-        border-radius: 20px;
-        display: inline-block;
-      }
-      .metric-card.positive .metric-compare {
-        background: rgba(34, 197, 94, 0.15);
-        color: #22c55e;
-      }
-      .metric-card.negative .metric-compare {
-        background: rgba(239, 68, 68, 0.15);
-        color: #ef4444;
-      }
-      
-      /* Chart Sections */
-      .chart-section {
-        background: var(--card-bg);
-        border: 1px solid var(--border);
-        border-radius: 16px;
-        padding: 1.5rem;
-        margin: 2rem 0;
-      }
-      .chart-section h4 {
-        margin: 0 0 0.5rem;
-        color: var(--ink);
-        font-size: 1.1rem;
-      }
-      .chart-section .chart-subtitle {
-        color: var(--muted);
-        font-size: 0.9rem;
-        margin-bottom: 1.5rem;
-      }
-      .chart-container {
-        position: relative;
-        height: 300px;
-        margin: 1rem 0;
-      }
-      .chart-container.tall {
-        height: 400px;
-      }
-      .chart-container.short {
-        height: 250px;
-      }
-      
-      /* Comparison Table */
-      .comparison-table {
-        width: 100%;
-        border-collapse: collapse;
-        margin: 1.5rem 0;
-        font-size: 0.9rem;
-      }
-      .comparison-table th, .comparison-table td {
-        padding: 0.75rem 1rem;
-        text-align: left;
-        border-bottom: 1px solid var(--border);
-      }
-      .comparison-table th {
-        background: var(--card-bg);
-        font-weight: 600;
-        color: var(--ink);
-      }
-      .comparison-table td {
-        color: var(--muted);
-      }
-      .comparison-table tr:last-child td {
-        border-bottom: none;
-      }
-      .comparison-table .positive {
-        color: #22c55e;
-        font-weight: 600;
-      }
-      .comparison-table .negative {
-        color: #ef4444;
-        font-weight: 600;
-      }
-      .comparison-table .highlight-row {
-        background: rgba(14, 165, 233, 0.08);
-      }
-      .comparison-table .highlight-row td {
-        color: var(--ink);
-        font-weight: 600;
-      }
-      
-      /* Duplication Matrix */
-      .matrix-container {
-        overflow-x: auto;
-        margin: 1.5rem 0;
-      }
-      .duplication-matrix {
-        width: 100%;
-        border-collapse: collapse;
-        font-size: 0.85rem;
-        min-width: 500px;
-      }
-      .duplication-matrix th, .duplication-matrix td {
-        padding: 0.6rem 0.8rem;
-        text-align: center;
-        border: 1px solid var(--border);
-      }
-      .duplication-matrix th {
-        background: var(--card-bg);
-        font-weight: 600;
-        color: var(--ink);
-      }
-      .duplication-matrix .brand-header {
-        text-align: left;
-        font-weight: 600;
-        color: var(--ink);
-        background: var(--card-bg);
-      }
-      .duplication-matrix .high {
-        background: rgba(239, 68, 68, 0.2);
-        color: #ef4444;
-        font-weight: 600;
-      }
-      .duplication-matrix .medium {
-        background: rgba(245, 158, 11, 0.2);
-        color: #f59e0b;
-      }
-      .duplication-matrix .low {
-        background: rgba(34, 197, 94, 0.15);
-        color: #22c55e;
-      }
-      .duplication-matrix .jordan-row {
-        background: rgba(14, 165, 233, 0.1);
-      }
-      
-      /* Recommendation Cards */
-      .recommendation-grid {
-        display: grid;
-        gap: 1.25rem;
-        margin: 2rem 0;
-      }
-      .recommendation-card {
-        background: var(--card-bg);
-        border: 1px solid var(--border);
-        border-radius: 12px;
-        padding: 1.5rem;
-        display: grid;
-        grid-template-columns: auto 1fr;
-        gap: 1rem;
-        align-items: start;
-      }
-      .recommendation-card .rec-number {
-        width: 40px;
-        height: 40px;
-        background: var(--accent);
-        color: #fff;
-        border-radius: 50%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-weight: 700;
-        font-size: 1.1rem;
-      }
-      .recommendation-card h4 {
-        margin: 0 0 0.5rem;
-        color: var(--ink);
-        font-size: 1.05rem;
-      }
-      .recommendation-card p {
-        margin: 0;
-        font-size: 0.95rem;
-        color: var(--muted);
-        line-height: 1.6;
-      }
-      
-      /* Tech Stack */
-      .tech-stack {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.5rem;
-        margin: 1.5rem 0;
-      }
-      .tech-tag {
-        background: var(--card-bg);
-        border: 1px solid var(--border);
-        padding: 0.4rem 0.8rem;
-        border-radius: 20px;
-        font-size: 0.8rem;
-        color: var(--muted);
-      }
-      
-      /* Insight Box */
-      .insight-box {
-        background: var(--card-bg);
-        border: 2px dashed var(--accent);
-        border-radius: 12px;
-        padding: 1.5rem;
-        margin: 2rem 0;
-      }
-      .insight-box h4 {
-        margin: 0 0 0.75rem;
-        color: var(--accent);
-        font-size: 0.9rem;
-        text-transform: uppercase;
-        letter-spacing: 0.05em;
-      }
-      .insight-box p {
-        margin: 0;
-        font-size: 1rem;
-        color: var(--ink);
-      }
-      
-      /* NPS Gauge */
-      .nps-section {
-        display: grid;
-        grid-template-columns: 200px 1fr;
-        gap: 2rem;
-        align-items: center;
-        margin: 1.5rem 0;
-      }
-      .nps-gauge {
-        text-align: center;
-      }
-      .nps-value {
-        font-size: 3.5rem;
-        font-weight: 700;
-        color: #ef4444;
-        line-height: 1;
-      }
-      .nps-label {
-        font-size: 0.9rem;
-        color: var(--muted);
-        margin-top: 0.5rem;
-      }
-      .nps-scale {
-        display: flex;
-        justify-content: space-between;
-        font-size: 0.75rem;
-        color: var(--muted);
-        margin-top: 0.5rem;
-      }
-      
-      @media (max-width: 600px) {
-        .story-container {
-          padding: 1rem 1rem 3rem;
-        }
-        .story-body p {
-          font-size: 1rem;
-        }
-        .metrics-grid {
-          grid-template-columns: 1fr 1fr;
-        }
-        .chart-container {
-          height: 250px;
-        }
-        .nps-section {
-          grid-template-columns: 1fr;
-        }
-        .recommendation-card {
-          grid-template-columns: 1fr;
-        }
-        .recommendation-card .rec-number {
-          width: 32px;
-          height: 32px;
-          font-size: 0.9rem;
-        }
-      }
-    </style>
   </head>
 
   <body class="page-shell">
@@ -505,7 +78,7 @@
     </header>
 
     <main class="page">
-      <article class="story-container">
+      <article class="story-container wide">
         <a href="/datastory/" class="back-link"><i class="fas fa-arrow-left"></i> Back to Data Stories</a>
         
         <header class="story-header">
@@ -658,195 +231,6 @@
           </div>
         </div>
 
-        <style>
-          .case-study-intro {
-            margin-bottom: 3rem;
-          }
-          .case-box {
-            background: var(--card-bg);
-            border: 2px solid var(--accent);
-            border-radius: 16px;
-            overflow: hidden;
-          }
-          .case-header {
-            background: linear-gradient(135deg, rgba(14, 165, 233, 0.15), rgba(56, 189, 248, 0.1));
-            padding: 1.25rem 1.5rem;
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            border-bottom: 1px solid var(--border);
-          }
-          .case-header .case-icon {
-            font-size: 1.5rem;
-          }
-          .case-header h2 {
-            margin: 0;
-            font-size: 1.3rem;
-            color: var(--ink);
-          }
-          .case-content {
-            padding: 1.5rem;
-          }
-          .case-section {
-            margin-bottom: 2rem;
-          }
-          .case-section:last-child {
-            margin-bottom: 0;
-          }
-          .case-section h3 {
-            font-size: 1.1rem;
-            color: var(--ink);
-            margin: 0 0 0.75rem;
-          }
-          .case-section p {
-            font-size: 1rem;
-            color: var(--muted);
-            margin: 0 0 0.75rem;
-            line-height: 1.7;
-          }
-          .case-section ul, .case-section ol {
-            margin: 0.75rem 0 0 1.25rem;
-            color: var(--muted);
-          }
-          .case-section li {
-            margin-bottom: 0.4rem;
-            line-height: 1.6;
-          }
-          .data-sources {
-            display: grid;
-            gap: 1rem;
-            margin-top: 1rem;
-          }
-          .data-source {
-            display: flex;
-            gap: 1rem;
-            align-items: flex-start;
-            background: var(--surface);
-            padding: 1rem;
-            border-radius: 10px;
-            border: 1px solid var(--border);
-          }
-          .data-source .source-icon {
-            font-size: 1.5rem;
-            flex-shrink: 0;
-          }
-          .data-source strong {
-            color: var(--ink);
-            display: block;
-            margin-bottom: 0.25rem;
-          }
-          .data-source p {
-            margin: 0;
-            font-size: 0.9rem;
-          }
-          .market-facts {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1rem;
-            margin-top: 1rem;
-          }
-          .fact {
-            text-align: center;
-            padding: 1rem;
-            background: var(--surface);
-            border-radius: 10px;
-            border: 1px solid var(--border);
-          }
-          .fact-number {
-            display: block;
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--accent);
-          }
-          .fact-label {
-            font-size: 0.8rem;
-            color: var(--muted);
-          }
-          .framework-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1rem;
-            margin-top: 1rem;
-          }
-          .framework-item {
-            background: var(--surface);
-            padding: 1rem;
-            border-radius: 10px;
-            border: 1px solid var(--border);
-          }
-          .framework-item strong {
-            color: var(--accent);
-            display: block;
-            margin-bottom: 0.5rem;
-            font-size: 0.95rem;
-          }
-          .framework-item p {
-            margin: 0;
-            font-size: 0.85rem;
-          }
-          .competitor-table {
-            width: 100%;
-            border-collapse: collapse;
-            margin-top: 1rem;
-            font-size: 0.9rem;
-          }
-          .competitor-table th, .competitor-table td {
-            padding: 0.75rem 1rem;
-            text-align: left;
-            border-bottom: 1px solid var(--border);
-          }
-          .competitor-table th {
-            background: var(--surface);
-            color: var(--ink);
-            font-weight: 600;
-          }
-          .competitor-table td {
-            color: var(--muted);
-          }
-          .competitor-table .highlight-row {
-            background: rgba(14, 165, 233, 0.1);
-          }
-          .competitor-table .highlight-row td {
-            color: var(--accent);
-          }
-          .case-question {
-            background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(251, 191, 36, 0.08));
-            border: 1px solid #f59e0b;
-            border-radius: 12px;
-            padding: 1.25rem;
-            margin-top: 1.5rem;
-          }
-          .case-question h3 {
-            color: #f59e0b;
-            margin: 0 0 0.75rem;
-          }
-          .case-question ol {
-            margin: 0 0 0 1.25rem;
-            color: var(--muted);
-          }
-          .case-question li {
-            margin-bottom: 0.4rem;
-          }
-          .case-footer {
-            background: var(--surface);
-            padding: 1rem 1.5rem;
-            text-align: center;
-            border-top: 1px solid var(--border);
-          }
-          .case-footer p {
-            margin: 0;
-            color: var(--ink);
-            font-size: 1rem;
-          }
-          @media (max-width: 768px) {
-            .market-facts {
-              grid-template-columns: repeat(2, 1fr);
-            }
-            .framework-grid {
-              grid-template-columns: 1fr;
-            }
-          }
-        </style>
         <!-- END CASE STUDY INTRODUCTION -->
 
         <div class="story-body">
@@ -1119,9 +503,9 @@
             <div>
               <p style="margin: 0;">
                 <strong>Score Breakdown:</strong><br>
-                • <span style="color: #ef4444;">Detractors (0-6):</span> ~150+ respondents (dominated by 107 at score 6)<br>
-                • <span style="color: #f59e0b;">Passives (7-8):</span> Significant segment<br>
-                • <span style="color: #22c55e;">Promoters (9-10):</span> Only ~68 respondents (45 at 9, 23 at 10)
+                • <span class="status-negative">Detractors (0-6):</span> ~150+ respondents (dominated by 107 at score 6)<br>
+                • <span class="status-warning">Passives (7-8):</span> Significant segment<br>
+                • <span class="status-positive">Promoters (9-10):</span> Only ~68 respondents (45 at 9, 23 at 10)
               </p>
             </div>
           </div>
@@ -1338,18 +722,19 @@
                      localStorage.getItem('theme') === 'dark';
       
       const colors = {
-        jordan: '#0ea5e9',
-        expected: '#64748b',
-        positive: '#22c55e',
-        negative: '#ef4444',
-        warning: '#f59e0b',
-        colgate: '#ef4444',
-        zendium: '#8b5cf6',
-        sensodyne: '#f59e0b',
-        text: isDark ? '#e2e8f0' : '#334155',
+        // Series colours in fixed order; a comparison is grey; status colours only for good / bad
+        jordan: '#2370cd',
+        colgate: '#e0632a',
+        zendium: '#009e7e',
+        expected: '#a3a3a3',
+        positive: '#15803d',
+        negative: '#b91c1c',
+        warning: '#a16207',
+        text: isDark ? '#a0a0a0' : '#555555',
         grid: isDark ? 'rgba(255,255,255,0.1)' : 'rgba(0,0,0,0.1)'
       };
 
+      Chart.defaults.font.family = 'Inter, sans-serif';
       Chart.defaults.color = colors.text;
       Chart.defaults.borderColor = colors.grid;
 
@@ -1361,13 +746,11 @@
           datasets: [{
             label: 'Jordan (Actual)',
             data: [11, 2.03, 0.451],
-            backgroundColor: colors.jordan,
-            borderRadius: 6
+            backgroundColor: colors.jordan
           }, {
             label: 'Dirichlet (Expected)',
             data: [13.1, 1.27, 0.192],
-            backgroundColor: colors.expected,
-            borderRadius: 6
+            backgroundColor: colors.expected
           }]
         },
         options: {
@@ -1390,8 +773,7 @@
           datasets: [{
             label: 'Penetration (%)',
             data: [32, 28, 18, 15, 11, 10, 8],
-            backgroundColor: ['#ef4444', '#8b5cf6', '#f59e0b', '#22c55e', '#0ea5e9', '#ec4899', '#64748b'],
-            borderRadius: 6
+            backgroundColor: (ctx) => ctx.chart.data.labels[ctx.dataIndex] === 'Jordan' ? colors.jordan : colors.expected
           }]
         },
         options: {
@@ -1416,13 +798,11 @@
           datasets: [{
             label: 'Jordan buyers → Other brands',
             data: [7.7, 8.8, 8.3],
-            backgroundColor: colors.jordan,
-            borderRadius: 6
+            backgroundColor: colors.jordan
           }, {
             label: 'Other brands → Jordan',
             data: [1.9, 1.2, 0.5],
-            backgroundColor: colors.negative,
-            borderRadius: 6
+            backgroundColor: colors.colgate
           }]
         },
         options: {
@@ -1446,18 +826,15 @@
           datasets: [{
             label: 'Jordan',
             data: [65, 12, 2, 18, 3],
-            backgroundColor: colors.jordan,
-            borderRadius: 6
+            backgroundColor: colors.jordan
           }, {
             label: 'Colgate',
             data: [95, 45, 28, 52, 22],
-            backgroundColor: colors.colgate,
-            borderRadius: 6
+            backgroundColor: colors.colgate
           }, {
             label: 'Zendium',
             data: [92, 38, 22, 48, 18],
-            backgroundColor: colors.zendium,
-            borderRadius: 6
+            backgroundColor: colors.zendium
           }]
         },
         options: {
@@ -1487,8 +864,7 @@
               colors.negative, colors.negative, colors.negative,
               colors.warning, colors.warning,
               colors.positive, colors.positive
-            ],
-            borderRadius: 4
+            ]
           }]
         },
         options: {
@@ -1539,8 +915,7 @@
           datasets: [{
             label: 'Jordan vs. Category Average',
             data: [-28, -18, -35, -22, -15, -12, -8, -5, 12, 8, 5],
-            backgroundColor: (ctx) => ctx.raw >= 0 ? colors.positive : colors.negative,
-            borderRadius: 4
+            backgroundColor: (ctx) => ctx.raw >= 0 ? colors.positive : colors.negative
           }]
         },
         options: {
