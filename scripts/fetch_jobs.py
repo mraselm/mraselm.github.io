@@ -9,6 +9,8 @@ Strategy:
   - Cross-portal deduplication: a normalised title+company fingerprint ensures
     the same job posted on both portals appears only once (Jobindex preferred).
   - A title-keyword whitelist acts as a final safety filter.
+  - When a portal is down or refuses us, its listings from the last run are kept
+    instead of being overwritten with nothing (see fetch_feed / carry_over_failed).
 
 Run locally:  python scripts/fetch_jobs.py
 Run via CI:   GitHub Actions (.github/workflows/fetch-jobs.yml)
@@ -17,8 +19,10 @@ Run via CI:   GitHub Actions (.github/workflows/fetch-jobs.yml)
 import json
 import os
 import re
+import sys
+import time
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 import requests
@@ -30,6 +34,12 @@ import requests
 MAX_PER_TYPE     = 25    # jobs to KEEP per job-type per category after filter & dedup
 FETCH_PER_QUERY  = 50    # jobs to FETCH from Jobindex per individual query
 MAX_JOB_AGE_MONTHS = 6
+
+REQUEST_PAUSE    = 1.0      # seconds between requests; bursts get 429 from Jobindex
+RETRY_WAITS      = (5, 15)  # seconds before each retry of a 429 / 5xx / network error
+MAX_RETRY_AFTER  = 60       # longest Retry-After we are willing to sit out
+GIVE_UP_AFTER    = 5        # failed queries in a row before a portal is left alone this run
+STALE_AFTER      = timedelta(days=3)  # fail the run when no portal has answered for this long
 
 # Title words that unambiguously mark a job as a student position.
 # If these appear in a title during the full-time/part-time fetch phase, skip it.
@@ -679,6 +689,79 @@ class _CrossPortalDedup:
 
 
 # ---------------------------------------------------------------------------
+# Requests
+# ---------------------------------------------------------------------------
+
+class _Portal:
+    """What one portal answered during this run."""
+
+    def __init__(self) -> None:
+        self.answered = 0
+        self.failures_in_a_row = 0
+        self.stopped = False
+        self.failed_categories: set[str] = set()
+
+
+PORTALS: dict[str, _Portal] = {"jobindex": _Portal(), "jobbank": _Portal()}
+
+
+def _retry_wait(resp: requests.Response | None, attempt: int) -> float:
+    """Seconds to wait before the next attempt, honouring a numeric Retry-After."""
+    header = resp.headers.get("Retry-After", "") if resp is not None else ""
+    wait = float(header) if header.isdigit() else 0.0
+    return max(wait, RETRY_WAITS[attempt])
+
+
+def _get_items(url: str, timeout: int) -> list[ET.Element]:
+    """GET one RSS URL, retrying temporary errors. Raises when it cannot be read."""
+    for attempt in range(len(RETRY_WAITS) + 1):
+        time.sleep(REQUEST_PAUSE)
+        resp = None
+        try:
+            resp = requests.get(url, headers=HEADERS, timeout=timeout)
+            resp.raise_for_status()
+            return ET.fromstring(resp.content).findall(".//item")
+        except requests.RequestException:
+            temporary = resp is None or resp.status_code == 429 or resp.status_code >= 500
+            if not temporary or attempt == len(RETRY_WAITS):
+                raise
+            wait = _retry_wait(resp, attempt)
+            if wait > MAX_RETRY_AFTER:
+                raise
+            time.sleep(wait)
+    raise AssertionError("unreachable")
+
+
+def fetch_feed(source: str, url: str, label: str, timeout: int) -> list[ET.Element]:
+    """Fetch one query and record whether the portal answered.
+
+    An empty list alone cannot tell "no such jobs" from "the portal is down", so
+    failures are recorded per category for carry_over_failed(). A portal that
+    refuses access, or keeps failing, is not asked again in this run.
+    """
+    portal = PORTALS[source]
+    if portal.stopped:
+        portal.failed_categories.add(label)
+        return []
+    try:
+        items = _get_items(url, timeout)
+    except (requests.RequestException, ET.ParseError) as exc:
+        print(f"    [ERR] {exc}")
+        portal.failed_categories.add(label)
+        portal.failures_in_a_row += 1
+        status = getattr(getattr(exc, "response", None), "status_code", None)
+        if status in (401, 403) or portal.failures_in_a_row >= GIVE_UP_AFTER:
+            portal.stopped = True
+            print(f"::warning::{source} is not answering (last error: {status or type(exc).__name__}); "
+                  "skipping it for the rest of this run")
+        return []
+    portal.answered += 1
+    portal.failures_in_a_row = 0
+    print(f"    [{len(items):2}] {url[-90:]}")
+    return items
+
+
+# ---------------------------------------------------------------------------
 # Jobbank.dk helpers
 # ---------------------------------------------------------------------------
 
@@ -723,22 +806,9 @@ def parse_jobbank_description(desc: str) -> tuple[str, str, str, str]:
     return jtype, company, location, deadline
 
 
-def fetch_jobbank_rss(query: str) -> list[ET.Element]:
+def fetch_jobbank_rss(query: str, label: str) -> list[ET.Element]:
     """Fetch and parse one Jobbank.dk RSS query."""
-    url = JOBBANK_RSS_URL.format(query=query)
-    try:
-        resp = requests.get(url, headers=HEADERS, timeout=45)
-        resp.raise_for_status()
-        root = ET.fromstring(resp.content)
-        items = root.findall(".//item")
-        print(f"    [{len(items):2}] {url}")
-        return items
-    except requests.RequestException as exc:
-        print(f"    [ERR] {exc}")
-        return []
-    except ET.ParseError as exc:
-        print(f"    [ERR] XML: {exc}")
-        return []
+    return fetch_feed("jobbank", JOBBANK_RSS_URL.format(query=query), label, timeout=45)
 
 
 def parse_jobbank_item(item: ET.Element) -> dict | None:
@@ -772,25 +842,13 @@ def parse_jobbank_item(item: ET.Element) -> dict | None:
 # Fetch & parse
 # ---------------------------------------------------------------------------
 
-def fetch_rss(query: str, job_type_param: str | None = "Fuldtid") -> list[ET.Element]:
+def fetch_rss(query: str, job_type_param: str | None, label: str) -> list[ET.Element]:
     """Fetch and parse one RSS query. job_type_param=None omits the filter."""
     if job_type_param:
         url = RSS_URL.format(query=query, maxcount=FETCH_PER_QUERY, jobtype=job_type_param)
     else:
         url = RSS_URL_NOTYPE.format(query=query, maxcount=FETCH_PER_QUERY)
-    try:
-        resp = requests.get(url, headers=HEADERS, timeout=20)
-        resp.raise_for_status()
-        root = ET.fromstring(resp.content)
-        items = root.findall(".//item")
-        print(f"    [{len(items):2}] {url[-90:]}")
-        return items
-    except requests.RequestException as exc:
-        print(f"    [ERR] {exc}")
-        return []
-    except ET.ParseError as exc:
-        print(f"    [ERR] XML: {exc}")
-        return []
+    return fetch_feed("jobindex", url, label, timeout=20)
 
 
 def parse_item(item: ET.Element) -> dict | None:
@@ -857,7 +915,7 @@ def fetch_category(label: str, queries: list[str],
     student_queries = STUDENT_QUERIES.get(label, [])
     student_jobs: list[dict] = []
     for q in student_queries:
-        for item in fetch_rss(q, None):
+        for item in fetch_rss(q, None, label):
             job = parse_item(item)
             if job and job["url"] not in local_seen:
                 if not posted_within_max_age(job.get("posted", "")):
@@ -887,7 +945,7 @@ def fetch_category(label: str, queries: list[str],
     for type_label, type_param in JOB_TYPES_PARAM.items():
         type_jobs: list[dict] = []
         for q in queries:
-            for item in fetch_rss(q, type_param):
+            for item in fetch_rss(q, type_param, label):
                 job = parse_item(item)
                 if not job or job["url"] in cross_seen:
                     continue
@@ -928,7 +986,7 @@ def fetch_category(label: str, queries: list[str],
     jobbank_jobs: list[dict] = []
     print(f"  [jobbank.dk ]")
     for q in jobbank_queries:
-        for item in fetch_jobbank_rss(q):
+        for item in fetch_jobbank_rss(q, label):
             job = parse_jobbank_item(item)
             if not job or job["url"] in cross_seen:
                 continue
@@ -1001,7 +1059,7 @@ def fetch_graduate_programs(
     # ── Jobindex ─────────────────────────────────────────────────────────
     ji_jobs: list[dict] = []
     for q in GRADUATE_QUERIES:
-        for item in fetch_rss(q, None):              # no arbejdstid filter
+        for item in fetch_rss(q, None, label):       # no arbejdstid filter
             job = parse_item(item)
             if not job or job["url"] in cross_seen:
                 continue
@@ -1026,7 +1084,7 @@ def fetch_graduate_programs(
     jb_jobs: list[dict] = []
     print(f"  [jobbank.dk ]")
     for q in jb_queries:
-        for item in fetch_jobbank_rss(q):
+        for item in fetch_jobbank_rss(q, label):
             job = parse_jobbank_item(item)
             if not job or job["url"] in cross_seen:
                 continue
@@ -1049,44 +1107,39 @@ def fetch_graduate_programs(
     return result
 
 
-def count_source_jobs(data: dict, source: str) -> int:
-    total = 0
-    for jobs in (data.get("categories") or {}).values():
-        total += sum(1 for job in jobs if job.get("source") == source)
-    return total
+def carry_over_failed(current: dict, previous: dict) -> int:
+    """Keep last run's jobs wherever a portal failed to answer for a category.
 
-
-def merge_source_from_previous(current: dict, previous: dict, source: str) -> bool:
-    """Restore source-specific jobs from previous data if the current run lost them."""
-    prev_categories = previous.get("categories") or {}
-    curr_categories = current.get("categories") or {}
-
-    previous_count = count_source_jobs(previous, source)
-    current_count = count_source_jobs(current, source)
-    if previous_count == 0 or current_count > 0:
-        return False
-
-    restored = 0
-    for label, jobs in prev_categories.items():
-        target = curr_categories.setdefault(label, [])
-        seen_urls = {job.get("url") for job in target}
+    A portal that did answer is trusted, so jobs it no longer lists disappear.
+    """
+    categories = current["categories"]
+    seen_urls = {job["url"] for jobs in categories.values() for job in jobs}
+    seen_jobs = _CrossPortalDedup()
+    for jobs in categories.values():
         for job in jobs:
-            if job.get("source") != source:
-                continue
-            url = job.get("url")
-            if url and url in seen_urls:
-                continue
-            target.append(job)
-            if url:
-                seen_urls.add(url)
-            restored += 1
+            seen_jobs.add(job["title"], job["company"])
 
-    if restored:
-        print(
-            f"[WARN] Current run returned 0 {source} jobs; restored "
-            f"{restored} {source} jobs from previous assets/data/jobs.json."
-        )
-    return restored > 0
+    kept = 0
+    for label, jobs in (previous.get("categories") or {}).items():
+        for job in jobs:
+            portal = PORTALS.get(job.get("source", ""))
+            if portal is None or label not in portal.failed_categories:
+                continue
+            if job["url"] in seen_urls or seen_jobs.is_duplicate(job["title"], job["company"]):
+                continue
+            seen_urls.add(job["url"])
+            categories.setdefault(label, []).append(job)
+            kept += 1
+    return kept
+
+
+def is_stale(previous: dict) -> bool:
+    """True when the listings on file are older than STALE_AFTER, or undated."""
+    try:
+        updated = datetime.strptime(previous.get("updated", ""), "%Y-%m-%dT%H:%M:%SZ")
+    except ValueError:
+        return True
+    return datetime.now(timezone.utc) - updated.replace(tzinfo=timezone.utc) > STALE_AFTER
 
 
 # ---------------------------------------------------------------------------
@@ -1127,7 +1180,17 @@ def main() -> None:
         cross_seen, cross_fingerprints,
     )
 
-    merge_source_from_previous(output, previous_output, "jobbank")
+    if not any(portal.answered for portal in PORTALS.values()):
+        # Leave the file alone, so the page keeps its listings and their real date.
+        print(f"\n::warning::No portal answered; keeping the listings from "
+              f"{previous_output.get('updated', 'an unknown date')}")
+        if is_stale(previous_output):
+            sys.exit(f"::error::No job portal has answered for more than {STALE_AFTER.days} days")
+        return
+
+    kept = carry_over_failed(output, previous_output)
+    if kept:
+        print(f"[INFO] Kept {kept} jobs from the previous run where a portal did not answer.")
     removed_old = prune_old_jobs(output["categories"])
     if removed_old:
         print(f"[INFO] Pruned {removed_old} jobs older than {MAX_JOB_AGE_MONTHS} months.")
