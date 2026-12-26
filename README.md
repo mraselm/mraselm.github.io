@@ -59,7 +59,7 @@ python scripts/fetch_jobs.py
 
 - HTML5, CSS3, JavaScript (no build step required)
 - GitHub Pages + Jekyll config (`_config.yml`) + custom domain (`CNAME`)
-- Font Awesome and Google Fonts
+- Font Awesome, and Inter self-hosted from `assets/webfonts`
 - Google Analytics 4 and Looker Studio
 - Formspree, Tawk.to, CountAPI
 - Cover-letter API endpoint hosted externally (Cloudflare Worker URL configured in `cover-letter/index.html`)
@@ -82,6 +82,6 @@ Then open `http://localhost:8000/home/`.
 - `analytics/`: GA4/Looker dashboard page
 - `cover-letter/`: AI cover-letter web app
 - `resume/`: resume page
-- `assets/css`, `assets/js`, `assets/data`: styles, shared scripts, data files
+- `assets/css`, `assets/js`, `assets/data`: styles, shared scripts, data files. `main.css` holds the design tokens and shared styles, `story.css` the data story pages
 - `scripts/`: maintenance scripts (job data fetcher)
 - `.github/workflows/`: scheduled automation

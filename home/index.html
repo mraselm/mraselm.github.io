@@ -22,9 +22,6 @@
     <link rel="apple-touch-icon" href="/images/rmlogo.jpg" />
 
     <!-- Preload critical fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&display=swap" as="style" />
 
     <link rel="stylesheet" href="/assets/css/main.css" />
     <noscript><link rel="stylesheet" href="/assets/css/noscript.css" /></noscript>
@@ -335,31 +332,35 @@
           </div>
 
           <div class="hero-visual animate-fade delay-3">
-            <div class="hero-card">
-              <img src="/images/businessanalyst.jpg" alt="Business analytics dashboard" loading="eager" fetchpriority="high" />
-              <div class="note" data-i18n="hero_note"><i class="fas fa-bolt"></i> Clear analysis. Faster decisions.</div>
-              <p data-i18n="hero_para">
-                I work across analytics, BI, and applied machine learning to turn messy data into dashboards, models, and workflows
-                that people can actually use.
-              </p>
+            <p class="hero-caption" data-i18n="hero_note">Clear analysis. Faster decisions.</p>
+            <div class="works">
+              <a href="/datastory/churn-prediction/"><img src="/images/customerchurn.jpg" alt="" loading="eager" /><span>Customer Churn</span></a>
+              <a href="/datastory/parking-prediction/"><img src="/images/parking.png" alt="" loading="eager" /><span>Parking in Aarhus</span></a>
+              <a href="/datastory/stock-prediction/"><img src="/images/candlestick.jpg" alt="" loading="eager" /><span>Candlestick CNN</span></a>
+              <a href="/datastory/mobile-pricing/"><img src="/images/mobilecase.jpg" alt="" loading="eager" /><span>Mobile Pricing</span></a>
+              <a href="/bi-jobs/"><img src="/images/job-board.png" alt="" loading="eager" /><span>BI Jobs Board</span></a>
+              <a href="/analytics/"><img src="/images/portfolio-dashboard.png" alt="" loading="eager" /><span>Live Analytics</span></a>
             </div>
-            <div class="meta-grid">
-              <div class="meta-item animate-fade-up delay-4">
-                <span><i class="fas fa-graduation-cap meta-icon" aria-hidden="true"></i><span data-i18n="meta_current_label">Current</span></span>
-                <strong data-i18n="meta_current">MSc in Business Intelligence, Aarhus University</strong>
-              </div>
-              <div class="meta-item animate-fade-up delay-5">
-                <span><i class="fas fa-bullseye meta-icon" aria-hidden="true"></i><span data-i18n="meta_focus_label">Focus</span></span>
-                <strong data-i18n="meta_focus">Data Strategy · Forecasting · Customer Analytics</strong>
-              </div>
-              <div class="meta-item animate-fade-up delay-6">
-                <span><i class="fas fa-chart-line meta-icon" aria-hidden="true"></i><span data-i18n="meta_strengths_label">Strengths</span></span>
-                <strong data-i18n="meta_strengths">Dashboard Storytelling · Rapid Prototyping · Explainable ML</strong>
-              </div>
-              <div class="meta-item animate-fade-up delay-6">
-                <span><i class="fas fa-briefcase meta-icon" aria-hidden="true"></i><span data-i18n="meta_available_label">Available for</span></span>
-                <strong data-i18n="meta_available">Data Analyst · BI Analyst</strong>
-              </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="meta-grid">
+            <div class="meta-item animate-fade-up delay-4">
+              <span><i class="fas fa-graduation-cap meta-icon" aria-hidden="true"></i><span data-i18n="meta_current_label">Current</span></span>
+              <strong data-i18n="meta_current">MSc in Business Intelligence, Aarhus University</strong>
+            </div>
+            <div class="meta-item animate-fade-up delay-5">
+              <span><i class="fas fa-bullseye meta-icon" aria-hidden="true"></i><span data-i18n="meta_focus_label">Focus</span></span>
+              <strong data-i18n="meta_focus">Data Strategy · Forecasting · Customer Analytics</strong>
+            </div>
+            <div class="meta-item animate-fade-up delay-6">
+              <span><i class="fas fa-chart-line meta-icon" aria-hidden="true"></i><span data-i18n="meta_strengths_label">Strengths</span></span>
+              <strong data-i18n="meta_strengths">Dashboard Storytelling · Rapid Prototyping · Explainable ML</strong>
+            </div>
+            <div class="meta-item animate-fade-up delay-6">
+              <span><i class="fas fa-briefcase meta-icon" aria-hidden="true"></i><span data-i18n="meta_available_label">Available for</span></span>
+              <strong data-i18n="meta_available">Data Analyst · BI Analyst</strong>
             </div>
           </div>
         </div>
@@ -530,6 +531,9 @@
           <div class="section-header">
             <p class="eyebrow" data-i18n="foryou_eyebrow">How Can I Help?</p>
             <h2 class="section-title" data-i18n="foryou_title">What I can do for you</h2>
+            <p data-i18n="hero_para">
+              I turn messy business data into dashboards, models, and workflows that teams can actually use.
+            </p>
             <p data-i18n="foryou_desc">Choose the fastest path depending on why you're here: hiring, recruiting, or collaboration.</p>
           </div>
           <div class="persona-grid">
