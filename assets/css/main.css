@@ -727,7 +727,10 @@ a.badge:hover { border-color: currentColor; color: var(--ink); }
   font-size: 0.8125rem;
   color: var(--muted);
 }
-.meta-item strong { font-size: 0.9375rem; font-weight: 650; line-height: 1.4; }
+.meta-item strong { display: block; font-size: 0.9375rem; font-weight: 650; line-height: 1.4; }
+.meta-item strong + strong { margin-top: 0.4rem; }
+.meta-item a { text-decoration: underline; text-underline-offset: 3px; }
+.meta-item a:hover { text-decoration-thickness: 2px; }
 .meta-icon { font-size: 0.75rem; }
 
 /* ── Search: what you type is the headline ────────────────────────────── */
