@@ -1,11 +1,22 @@
 {
-  "updated": "2026-12-23T10:05:35Z",
+  "updated": "2026-12-28T19:03:42Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
   ],
   "categories": {
     "data analyst": [
+      {
+        "title": "Cost & Dataspecialist (Data Analyst) – Tilbud, Design & Økonomi",
+        "company": "NCC Danmark",
+        "location": "Søborg",
+        "url": "https://www.jobindex.dk/vis-job/h1724621",
+        "posted": "2026-12-14",
+        "snippet": "Vil du analysere priser fra vores tidligere byggeprojekter og skabe et solidt datagrundlag for nye tilbud og projekter?Du får ansvar for at bearbejde, indsamle, strukturere, kvalitetssikre og vedligeholde afdelingens data og erfar",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
       {
         "title": "Senior Data Analyst Consultant, Permanent contract",
         "company": "Devoteam A/S",
@@ -18,6 +29,28 @@
         "job_type": "full-time"
       },
       {
+        "title": "Data Analyst (FCP)",
+        "company": "Lunar A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14156610",
+        "posted": "2026-12-16",
+        "snippet": "Banking hasn't changed much in decades.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Student Worker Data Analyst, AID",
+        "company": "GN Group",
+        "location": "Ballerup",
+        "url": "https://www.jobindex.dk/vis-job/r14146740",
+        "posted": "2026-12-10",
+        "snippet": "We are looking for a curious and motivated Student Assistant to join our BI, Reporting & Analytics team.",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "Senior Data Analyst",
         "company": "GN Group",
         "location": "Ballerup",
@@ -25,17 +58,6 @@
         "posted": "2026-12-09",
         "snippet": "Are you a data engineer who enjoys building reliable data pipelines and helping teams make better use of their data?",
         "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Advanced Data Analyst til Analytics i TV 2",
-        "company": "TV 2 Danmark A/S",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14137420",
-        "posted": "2026-12-04",
-        "snippet": "Advanced Data Analyst til Analytics i TV 2 Er du også vild med data?",
-        "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
       },
@@ -82,42 +104,20 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
-      },
-      {
-        "title": "Cost & Dataspecialist (Data Analyst) – Tilbud, Design & Økonomi",
-        "company": "NCC Danmark",
-        "location": "Søborg",
-        "url": "https://www.jobindex.dk/vis-job/h1724621",
-        "posted": "2026-12-14",
-        "snippet": "Vil du analysere priser fra vores tidligere byggeprojekter og skabe et solidt datagrundlag for nye tilbud og projekter?Du får ansvar for at bearbejde, indsamle, strukturere, kvalitetssikre og vedligeholde afdelingens data og erfar",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "part-time"
-      },
-      {
-        "title": "Data Analyst (FCP)",
-        "company": "Lunar A/S",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14156610",
-        "posted": "2026-12-16",
-        "snippet": "Banking hasn't changed much in decades.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "part-time"
-      },
-      {
-        "title": "Student Worker Data Analyst, AID",
-        "company": "GN Group",
-        "location": "Ballerup",
-        "url": "https://www.jobindex.dk/vis-job/r14146740",
-        "posted": "2026-12-10",
-        "snippet": "We are looking for a curious and motivated Student Assistant to join our BI, Reporting & Analytics team.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "part-time"
       }
     ],
     "business analyst": [
+      {
+        "title": "Business Analyst",
+        "company": "BESTSELLER",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/h1729121",
+        "posted": "2026-12-23",
+        "snippet": "Are you motivated by working with data, developing optimisation tools and finding ways to improve business performance? Whether you're a recent graduate ready to put your knowledge into practice or have a few years of experience,",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
       {
         "title": "Business Analyst/Projektleder til it-systemet bag ejendomsvurderingerne",
         "company": "Udviklings- og Forenklingsstyrelsen",
@@ -260,17 +260,6 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
-      },
-      {
-        "title": "Studiejob som Junior Financial Analyst",
-        "company": "Gyldendal A/S",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1727771",
-        "posted": "2026-12-21",
-        "snippet": "Er du analytisk stærk, nysgerrig på forretning og klar til at omsætte din økonomiske viden til praksis?Vi søger en engageret og selvstændig studerende til en fagligt udfordrende rolle i Business Finance.Her får du et studiejob, hv",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "student"
       }
     ],
     "business intelligence": [
@@ -297,23 +286,23 @@
         "job_type": "full-time"
       },
       {
+        "title": "Student Analyst - Pricing & Market Intelligence",
+        "company": "G&O Maritime Group",
+        "location": "Lyngby",
+        "url": "https://www.jobindex.dk/vis-job/h1729163",
+        "posted": "2026-12-23",
+        "snippet": "Got an Analytical Mind and a Commercial Spark? Do you love digging into data, spotting trends and figuring out what makes businesses tick? From exploring market trends to supporting pricing initiatives, you'll get hands-on experie",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "student"
+      },
+      {
         "title": "Studentermedarbejder til BIOFOS besøgstjeneste KloakLab",
         "company": "BIOFOS",
         "location": "Copenhagen",
         "url": "https://www.jobindex.dk/vis-job/h1728920",
         "posted": "2026-12-23",
         "snippet": "Vi søger nye studentermedhjælpere, der skal videreformidle processerne omkring spildevandsrensning til skoleelever og andre interesserede i hovedstadsområdet.Dine arbejdsopgaver vil bl.a. være:At tage imod de besøgende og gennemgå",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "student"
-      },
-      {
-        "title": "Vi mangler studentermedhjælpere til Det Kgl. Bibliotek – Arts Aarhus og Aarhus BSS (tidsbegrænset)",
-        "company": "Det Kgl. Bibliotek",
-        "location": "Vejle",
-        "url": "https://www.jobindex.dk/vis-job/h1728516",
-        "posted": "2026-12-22",
-        "snippet": "",
         "lang": "da",
         "source": "jobindex",
         "job_type": "student"
@@ -354,13 +343,13 @@
         "job_type": "student"
       },
       {
-        "title": "Vi mangler studentermedhjælpere til Det Kgl. Bibliotek – Arts Aarhus og Aarhus BSS (tidsbegrænset)",
-        "company": "Det Kgl. Bibliotek",
-        "location": "Vejle",
-        "url": "https://www.jobindex.dk/vis-job/h1728516",
-        "posted": "2026-12-22",
-        "snippet": "",
-        "lang": "da",
+        "title": "Student Analyst - Pricing & Market Intelligence",
+        "company": "G&O Maritime Group",
+        "location": "Lyngby",
+        "url": "https://www.jobindex.dk/vis-job/h1729163",
+        "posted": "2026-12-23",
+        "snippet": "Got an Analytical Mind and a Commercial Spark? Do you love digging into data, spotting trends and figuring out what makes businesses tick? From exploring market trends to supporting pricing initiatives, you'll get hands-on experie",
+        "lang": "en",
         "source": "jobindex",
         "job_type": "student"
       }
@@ -407,6 +396,17 @@
         "posted": "2026-12-15",
         "snippet": "Hvad sker der med lønsomheden i en forsikringsportefølje, hvis der kommer flere skader end forventet?Hos os får du lov til både at undersøge den slags spørgsmål i data og bygge værktøjer, så kollegerne selv kan udforske svarene. S",
         "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data Scientist til Danica, Business Data & Analytics",
+        "company": "Danske Bank",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/r14173779",
+        "posted": "2026-12-28",
+        "snippet": "",
+        "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
       },
