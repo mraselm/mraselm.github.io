@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T02:25:04Z",
+  "updated": "2026-12-29T11:01:14Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -174,6 +174,17 @@
         "job_type": "full-time"
       },
       {
+        "title": "Business Analyst til FinOps-teamet i Cloud Platforms and FinOps",
+        "company": "Energinet",
+        "location": "Fredericia",
+        "url": "https://www.jobindex.dk/vis-job/h1722256",
+        "posted": "2026-12-04",
+        "snippet": "Som Business Analyst i Energinets FinOps-team i Cloud Platforms and FinOps arbejder du tæt på både data, økonomi og udvikling, og du følger analyser fra behov til handling.Du bliver teamets anden Business Analyst i Fredericia og o",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "Business Analyst for Risk and Compliance GenAI Cluster",
         "company": "Danske Bank",
         "location": "Denmark",
@@ -286,6 +297,17 @@
         "job_type": "full-time"
       },
       {
+        "title": "Studentermedhjælpere til Aabenraa Bibliotek",
+        "company": "Aabenraa Kommune",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/h1729432",
+        "posted": "2026-12-29",
+        "snippet": "Vi forestiller os, at du er under uddannelse og har lyst til at supplere dit studie med praktisk erhvervserfaring.Arbejdstiden kommer som udgangspunkt til at ligge i den selvbetjente åbningstid, hvilket betyder, at du er den perso",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
+      },
+      {
         "title": "Student Analyst - Pricing & Market Intelligence",
         "company": "G&O Maritime Group",
         "location": "Lyngby",
@@ -295,31 +317,9 @@
         "lang": "en",
         "source": "jobindex",
         "job_type": "student"
-      },
-      {
-        "title": "Studentermedarbejder til BIOFOS besøgstjeneste KloakLab",
-        "company": "BIOFOS",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1728920",
-        "posted": "2026-12-23",
-        "snippet": "Vi søger nye studentermedhjælpere, der skal videreformidle processerne omkring spildevandsrensning til skoleelever og andre interesserede i hovedstadsområdet.Dine arbejdsopgaver vil bl.a. være:At tage imod de besøgende og gennemgå",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "student"
       }
     ],
     "bi specialist": [
-      {
-        "title": "BI Specialist hos ISS Danmark",
-        "company": "ISS Facility Services A/S",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14157534",
-        "posted": "2026-12-16",
-        "snippet": "Vil du omsætte data til værdifuld indsigt, der gør en forskel for både vores kunder og forretning?",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
       {
         "title": "NGI søger en Business Intelligence Specialist til vores Finance-team",
         "company": "NGI A/S",
@@ -332,6 +332,28 @@
         "job_type": "full-time"
       },
       {
+        "title": "BI Specialist hos ISS Danmark",
+        "company": "ISS Facility Services A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14157534",
+        "posted": "2026-12-16",
+        "snippet": "Vil du omsætte data til værdifuld indsigt, der gør en forskel for både vores kunder og forretning?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "part-time"
+      },
+      {
+        "title": "Studentermedhjælpere til Aabenraa Bibliotek",
+        "company": "Aabenraa Kommune",
+        "location": "Denmark",
+        "url": "https://www.jobindex.dk/vis-job/h1729432",
+        "posted": "2026-12-29",
+        "snippet": "Vi forestiller os, at du er under uddannelse og har lyst til at supplere dit studie med praktisk erhvervserfaring.Arbejdstiden kommer som udgangspunkt til at ligge i den selvbetjente åbningstid, hvilket betyder, at du er den perso",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
+      },
+      {
         "title": "Studentermedarbejder til BIOFOS besøgstjeneste KloakLab",
         "company": "BIOFOS",
         "location": "Copenhagen",
@@ -339,17 +361,6 @@
         "posted": "2026-12-23",
         "snippet": "Vi søger nye studentermedhjælpere, der skal videreformidle processerne omkring spildevandsrensning til skoleelever og andre interesserede i hovedstadsområdet.Dine arbejdsopgaver vil bl.a. være:At tage imod de besøgende og gennemgå",
         "lang": "da",
-        "source": "jobindex",
-        "job_type": "student"
-      },
-      {
-        "title": "Student Analyst - Pricing & Market Intelligence",
-        "company": "G&O Maritime Group",
-        "location": "Lyngby",
-        "url": "https://www.jobindex.dk/vis-job/h1729163",
-        "posted": "2026-12-23",
-        "snippet": "Got an Analytical Mind and a Commercial Spark? Do you love digging into data, spotting trends and figuring out what makes businesses tick? From exploring market trends to supporting pricing initiatives, you'll get hands-on experie",
-        "lang": "en",
         "source": "jobindex",
         "job_type": "student"
       }
