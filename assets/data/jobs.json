@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:01:14Z",
+  "updated": "2026-12-29T18:51:02Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -174,17 +174,6 @@
         "job_type": "full-time"
       },
       {
-        "title": "Business Analyst til FinOps-teamet i Cloud Platforms and FinOps",
-        "company": "Energinet",
-        "location": "Fredericia",
-        "url": "https://www.jobindex.dk/vis-job/h1722256",
-        "posted": "2026-12-04",
-        "snippet": "Som Business Analyst i Energinets FinOps-team i Cloud Platforms and FinOps arbejder du tæt på både data, økonomi og udvikling, og du følger analyser fra behov til handling.Du bliver teamets anden Business Analyst i Fredericia og o",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
         "title": "Business Analyst for Risk and Compliance GenAI Cluster",
         "company": "Danske Bank",
         "location": "Denmark",
@@ -317,9 +306,31 @@
         "lang": "en",
         "source": "jobindex",
         "job_type": "student"
+      },
+      {
+        "title": "Studentermedarbejder til BIOFOS besøgstjeneste KloakLab",
+        "company": "BIOFOS",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1728920",
+        "posted": "2026-12-23",
+        "snippet": "Vi søger nye studentermedhjælpere, der skal videreformidle processerne omkring spildevandsrensning til skoleelever og andre interesserede i hovedstadsområdet.Dine arbejdsopgaver vil bl.a. være:At tage imod de besøgende og gennemgå",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
       }
     ],
     "bi specialist": [
+      {
+        "title": "BI Specialist hos ISS Danmark",
+        "company": "ISS Facility Services A/S",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14157534",
+        "posted": "2026-12-16",
+        "snippet": "Vil du omsætte data til værdifuld indsigt, der gør en forskel for både vores kunder og forretning?",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
       {
         "title": "NGI søger en Business Intelligence Specialist til vores Finance-team",
         "company": "NGI A/S",
@@ -330,17 +341,6 @@
         "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
-      },
-      {
-        "title": "BI Specialist hos ISS Danmark",
-        "company": "ISS Facility Services A/S",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14157534",
-        "posted": "2026-12-16",
-        "snippet": "Vil du omsætte data til værdifuld indsigt, der gør en forskel for både vores kunder og forretning?",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "part-time"
       },
       {
         "title": "Studentermedhjælpere til Aabenraa Bibliotek",
@@ -361,6 +361,17 @@
         "posted": "2026-12-23",
         "snippet": "Vi søger nye studentermedhjælpere, der skal videreformidle processerne omkring spildevandsrensning til skoleelever og andre interesserede i hovedstadsområdet.Dine arbejdsopgaver vil bl.a. være:At tage imod de besøgende og gennemgå",
         "lang": "da",
+        "source": "jobindex",
+        "job_type": "student"
+      },
+      {
+        "title": "Student Analyst - Pricing & Market Intelligence",
+        "company": "G&O Maritime Group",
+        "location": "Lyngby",
+        "url": "https://www.jobindex.dk/vis-job/h1729163",
+        "posted": "2026-12-23",
+        "snippet": "Got an Analytical Mind and a Commercial Spark? Do you love digging into data, spotting trends and figuring out what makes businesses tick? From exploring market trends to supporting pricing initiatives, you'll get hands-on experie",
+        "lang": "en",
         "source": "jobindex",
         "job_type": "student"
       }
@@ -407,6 +418,17 @@
         "posted": "2026-12-15",
         "snippet": "Hvad sker der med lønsomheden i en forsikringsportefølje, hvis der kommer flere skader end forventet?Hos os får du lov til både at undersøge den slags spørgsmål i data og bygge værktøjer, så kollegerne selv kan udforske svarene. S",
         "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Data and Infrastructure Architect for the Center for Pharmaceutical Data Science Education (CPDSE) at University of Copenhage...",
+        "company": "",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/r14174241",
+        "posted": "2026-12-29",
+        "snippet": "Background The Center for Pharmaceutical Data Science Education is a joint effort by seven departments at two universities to raise the...",
+        "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
       },
