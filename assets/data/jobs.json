@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:59:05Z",
+  "updated": "2026-12-31T18:47:40Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -439,17 +439,6 @@
         "url": "https://www.jobindex.dk/vis-job/r14159501",
         "posted": "2026-12-17",
         "snippet": "Every day, our retention teams call thousands of merchants across all Flatpays 8 markets.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Senior Data Scientist for Credit Portfolio Stress Testing (GenAI Experience)",
-        "company": "Danske Bank",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/r14147407",
-        "posted": "2026-12-10",
-        "snippet": "Join our collaborative team at Danske Bank, where we estimate loan losses under stress scenarios.",
         "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
