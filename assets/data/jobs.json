@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:06:31Z",
+  "updated": "2026-12-31T02:44:30Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -46,17 +46,6 @@
         "url": "https://www.jobindex.dk/vis-job/r14146740",
         "posted": "2026-12-10",
         "snippet": "We are looking for a curious and motivated Student Assistant to join our BI, Reporting & Analytics team.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Senior Data Analyst",
-        "company": "GN Group",
-        "location": "Ballerup",
-        "url": "https://www.jobindex.dk/vis-job/r14144391",
-        "posted": "2026-12-09",
-        "snippet": "Are you a data engineer who enjoys building reliable data pipelines and helping teams make better use of their data?",
         "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
