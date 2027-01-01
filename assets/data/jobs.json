@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T18:47:40Z",
+  "updated": "2027-01-01T00:39:18Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -35,17 +35,6 @@
         "url": "https://www.jobindex.dk/vis-job/r14156610",
         "posted": "2026-12-16",
         "snippet": "Banking hasn't changed much in decades.",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Student Worker Data Analyst, AID",
-        "company": "GN Group",
-        "location": "Ballerup",
-        "url": "https://www.jobindex.dk/vis-job/r14146740",
-        "posted": "2026-12-10",
-        "snippet": "We are looking for a curious and motivated Student Assistant to join our BI, Reporting & Analytics team.",
         "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
@@ -455,6 +444,17 @@
         "job_type": "full-time"
       },
       {
+        "title": "Robotics Vision & AI Engineer",
+        "company": "BEUMER Group A/S",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/h1722103",
+        "posted": "2027-01-01",
+        "snippet": "Do you want to turn advanced computer vision and AI into reliable, scalable airport automation products?You will collaborate with colleagues across software, robotics, controls, mechanical and electrical engineering to transform p",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "AI Engineer",
         "company": "DANISH CROWN A/S",
         "location": "Randers",
@@ -484,17 +484,6 @@
         "posted": "2026-12-07",
         "snippet": "Vil du stå i spidsen for et stærkt AI Engineering-team og være med til at forme, hvordan GF Forsikring omsætter generativ AI til løsninger, der gør en reel forskel?Rollen ligger i krydsfeltet mellem mennesker, teknologi og forretn",
         "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Robotics Vision & AI Engineer",
-        "company": "BEUMER Group A/S",
-        "location": "Aarhus",
-        "url": "https://www.jobindex.dk/vis-job/h1722103",
-        "posted": "2026-12-04",
-        "snippet": "Do you want to turn advanced computer vision and AI into reliable, scalable airport automation products?You will collaborate with colleagues across software, robotics, controls, mechanical and electrical engineering to transform p",
-        "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
       },
