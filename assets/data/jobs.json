@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T23:40:52Z",
+  "updated": "2027-01-02T06:22:45Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -433,23 +433,23 @@
         "job_type": "full-time"
       },
       {
-        "title": "Robotics Vision & AI Engineer",
-        "company": "BEUMER Group A/S",
-        "location": "Aarhus",
-        "url": "https://www.jobindex.dk/vis-job/h1722103",
-        "posted": "2027-01-01",
-        "snippet": "Do you want to turn advanced computer vision and AI into reliable, scalable airport automation products?You will collaborate with colleagues across software, robotics, controls, mechanical and electrical engineering to transform p",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
         "title": "Scale AI as a Senior AI Engineer at Norlys",
         "company": "Norlys",
         "location": "Copenhagen",
         "url": "https://www.jobindex.dk/vis-job/h1725537",
         "posted": "2026-12-16",
         "snippet": "As part of the AI team, you will help shape the future of Norlys.As a Senior AI Engineer, you will not only build, you will help set direction. You will make architectural decisions for our AI services, help shape the engineering",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Robotics Vision & AI Engineer",
+        "company": "BEUMER Group A/S",
+        "location": "Aarhus",
+        "url": "https://www.jobindex.dk/vis-job/h1722103",
+        "posted": "2027-01-01",
+        "snippet": "Do you want to turn advanced computer vision and AI into reliable, scalable airport automation products?You will collaborate with colleagues across software, robotics, controls, mechanical and electrical engineering to transform p",
         "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
