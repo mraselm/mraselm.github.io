@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:22:45Z",
+  "updated": "2027-01-02T14:30:23Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -506,17 +506,6 @@
         "posted": "2026-12-17",
         "snippet": "Build the AI that turns pharma field meetings into data people can trust, and prove it is right.",
         "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
-        "title": "Forward Deployed AI Engineer til Semler IT",
-        "company": "Semler Gruppen",
-        "location": "Brøndby",
-        "url": "https://www.jobindex.dk/vis-job/h1722318",
-        "posted": "2026-12-04",
-        "snippet": "Du vil arbejde med konkrete muligheder på tværs af Semler Gruppen, herunder automatisering af processer, bedre beslutningsstøtte og nye kunde- og medarbejderoplevelser. Vi søger én, der drives af at levere forretningsværdi og -løs",
-        "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
       }
