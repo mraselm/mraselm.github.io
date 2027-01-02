@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:27:24Z",
+  "updated": "2027-01-01T23:40:52Z",
   "sources": [
     "https://www.jobindex.dk/",
     "https://jobbank.dk/"
@@ -242,6 +242,17 @@
     ],
     "business intelligence": [
       {
+        "title": "Business Intelligence analytiker – med flair for håndtering af data, analyser og BI-rapportering",
+        "company": "Administrations- og Servicestyrelsen",
+        "location": "Herning",
+        "url": "https://www.jobindex.dk/vis-job/h1722133",
+        "posted": "2027-01-02",
+        "snippet": "Kunne du tænke dig en hverdag, hvor du er i tæt kontakt med styrelserne og leverer indsigt til hele Skatte- og Vækstministeriets koncern via forskellige typer af data?Opgaverne spænder bredt fra udarbejdelsen af faste årshjulsleve",
+        "lang": "da",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
         "title": "Datawarehouse-specialist til Business Intelligence-teamet i DR",
         "company": "DR",
         "location": "Copenhagen",
@@ -271,17 +282,6 @@
         "posted": "2026-12-29",
         "snippet": "Vi forestiller os, at du er under uddannelse og har lyst til at supplere dit studie med praktisk erhvervserfaring.Arbejdstiden kommer som udgangspunkt til at ligge i den selvbetjente åbningstid, hvilket betyder, at du er den perso",
         "lang": "da",
-        "source": "jobindex",
-        "job_type": "student"
-      },
-      {
-        "title": "Student Analyst - Pricing & Market Intelligence",
-        "company": "G&O Maritime Group",
-        "location": "Lyngby",
-        "url": "https://www.jobindex.dk/vis-job/h1729163",
-        "posted": "2026-12-23",
-        "snippet": "Got an Analytical Mind and a Commercial Spark? Do you love digging into data, spotting trends and figuring out what makes businesses tick? From exploring market trends to supporting pricing initiatives, you'll get hands-on experie",
-        "lang": "en",
         "source": "jobindex",
         "job_type": "student"
       }
@@ -433,23 +433,23 @@
         "job_type": "full-time"
       },
       {
-        "title": "Scale AI as a Senior AI Engineer at Norlys",
-        "company": "Norlys",
-        "location": "Copenhagen",
-        "url": "https://www.jobindex.dk/vis-job/h1725537",
-        "posted": "2026-12-16",
-        "snippet": "As part of the AI team, you will help shape the future of Norlys.As a Senior AI Engineer, you will not only build, you will help set direction. You will make architectural decisions for our AI services, help shape the engineering",
-        "lang": "en",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
         "title": "Robotics Vision & AI Engineer",
         "company": "BEUMER Group A/S",
         "location": "Aarhus",
         "url": "https://www.jobindex.dk/vis-job/h1722103",
         "posted": "2027-01-01",
         "snippet": "Do you want to turn advanced computer vision and AI into reliable, scalable airport automation products?You will collaborate with colleagues across software, robotics, controls, mechanical and electrical engineering to transform p",
+        "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Scale AI as a Senior AI Engineer at Norlys",
+        "company": "Norlys",
+        "location": "Copenhagen",
+        "url": "https://www.jobindex.dk/vis-job/h1725537",
+        "posted": "2026-12-16",
+        "snippet": "As part of the AI team, you will help shape the future of Norlys.As a Senior AI Engineer, you will not only build, you will help set direction. You will make architectural decisions for our AI services, help shape the engineering",
         "lang": "en",
         "source": "jobindex",
         "job_type": "full-time"
@@ -488,17 +488,6 @@
         "job_type": "full-time"
       },
       {
-        "title": "Forward Deployed AI Engineer til Semler IT",
-        "company": "Semler Gruppen",
-        "location": "Brøndby",
-        "url": "https://www.jobindex.dk/vis-job/h1722318",
-        "posted": "2026-12-04",
-        "snippet": "Du vil arbejde med konkrete muligheder på tværs af Semler Gruppen, herunder automatisering af processer, bedre beslutningsstøtte og nye kunde- og medarbejderoplevelser. Vi søger én, der drives af at levere forretningsværdi og -løs",
-        "lang": "da",
-        "source": "jobindex",
-        "job_type": "full-time"
-      },
-      {
         "title": "AI Engineer",
         "company": "",
         "location": "Copenhagen",
@@ -517,6 +506,17 @@
         "posted": "2026-12-17",
         "snippet": "Build the AI that turns pharma field meetings into data people can trust, and prove it is right.",
         "lang": "en",
+        "source": "jobindex",
+        "job_type": "full-time"
+      },
+      {
+        "title": "Forward Deployed AI Engineer til Semler IT",
+        "company": "Semler Gruppen",
+        "location": "Brøndby",
+        "url": "https://www.jobindex.dk/vis-job/h1722318",
+        "posted": "2026-12-04",
+        "snippet": "Du vil arbejde med konkrete muligheder på tværs af Semler Gruppen, herunder automatisering af processer, bedre beslutningsstøtte og nye kunde- og medarbejderoplevelser. Vi søger én, der drives af at levere forretningsværdi og -løs",
+        "lang": "da",
         "source": "jobindex",
         "job_type": "full-time"
       }
